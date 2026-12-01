@@ -1,0 +1,103 @@
+/* ==========================================================================
+   CA Rashmi Kathpal — Design Tokens
+   Palette derived directly from CA-rashmi-logo-svg-05.svg:
+     - Steel Cobalt Blue: #125680 -> #2980B5
+     - Saffron Gold:      #FF9E12
+     - Ink Charcoal:      #1B1A1F
+   Harmonized with deep editorial navy (#0B2545), warm ivory (#FAF7F0),
+   and accessible teal (#126E63 / #1B998B).
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --color-navy: #0b2545;
+  --color-navy-elevated: #11325b;
+  --color-brand-blue: #125680;
+  --color-brand-blue-bright: #2980b5;
+  --color-gold: #ff9e12;
+  --color-gold-hover: #e58a08;
+  --color-gold-deep: #945600;
+  --color-gold-soft: #fdf3e1;
+  --color-teal: #1b998b;
+  --color-teal-accessible: #116b61;
+  --color-teal-soft: #e6f4f2;
+
+  /* Surfaces & Paper */
+  --color-ivory: #faf7f0;
+  --color-surface: #fffdf9;
+  --color-surface-tint: #f2ece0;
+  --color-surface-raised: #ffffff;
+
+  /* Typography & Ink */
+  --color-ink: #1b1a1f;
+  --color-ink-muted: #4c4e59;
+  --color-ink-subtle: #5d606c;
+  --color-on-navy: #faf7f0;
+  --color-on-navy-muted: #d5dfec;
+  --color-on-navy-gold: #ffbe5c;
+  --color-on-gold: #1b1a1f;
+
+  /* Borders & Hairlines */
+  --color-border: #ddd4c4;
+  --color-border-strong: #c2b6a1;
+  --color-input-border: #766f63;
+  --color-on-navy-border: rgba(250, 247, 240, 0.2);
+
+  /* Status & Validation */
+  --color-error: #b91c1c;
+  --color-error-bg: #fef2f2;
+  --color-success: #15693b;
+  --color-success-bg: #ecfdf5;
+  --color-warning-bg: #fff8eb;
+  --color-warning-text: #7c4700;
+  --color-warning-border: #e6b86a;
+
+  /* Typography Families (injected via next/font in RootLayout) */
+  --font-display: var(--font-fraunces, Georgia), var(--font-devanagari, sans-serif), serif;
+  --font-body: var(--font-jakarta, system-ui), var(--font-devanagari, sans-serif), -apple-system, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-hero: clamp(2.125rem, 1.5rem + 2.4vw, 3.375rem);
+  --text-section: clamp(1.75rem, 1.35rem + 1.4vw, 2.5rem);
+  --text-title: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+  --text-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+  --text-body: 1rem;
+  --text-sm: 0.9375rem;
+  --text-xs: 0.875rem;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Radii */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-pill: 9999px;
+
+  /* Shadows (warm offset elevation, never glowing halos) */
+  --shadow-xs: 0 1px 2px rgba(11, 37, 69, 0.06);
+  --shadow-sm: 0 4px 14px -4px rgba(11, 37, 69, 0.08);
+  --shadow-md: 0 12px 28px -8px rgba(11, 37, 69, 0.12);
+  --shadow-lg: 0 22px 44px -12px rgba(11, 37, 69, 0.16);
+
+  /* Container & Layers */
+  --container-max: 1280px;
+  --container-narrow: 880px;
+  --gutter: clamp(1rem, 3vw, 2.5rem);
+  --z-sticky: 30;
+  --z-header: 40;
+  --z-mobile-bar: 45;
+  --z-modal: 60;
+}
