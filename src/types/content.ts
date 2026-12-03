@@ -96,3 +96,11 @@ export interface TeamMember {
   software?: string[];
   confirmNote?: string;
 }
+
+export interface StudentProfile {
+  id: string;
+  name: string;
+  photoPath: string;
+  photoAlt: string;
+  programNote: string;
+}

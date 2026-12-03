@@ -1,0 +1,81 @@
+import type { StudentProfile } from '@/types/content';
+
+export const studentsList: StudentProfile[] = [
+  {
+    id: 'ansh-khanna',
+    name: 'Ansh Khanna',
+    photoPath: '/images/students/student-1.webp',
+    photoAlt: 'Ansh Khanna — Student at Rashmi Kathpal Commerce Institute',
+    programNote: 'Student [CONFIRM COURSE / BATCH WITH RASHMI]',
+  },
+  {
+    id: 'harsh-mahajan',
+    name: 'Harsh Mahajan',
+    photoPath: '/images/students/student-2.webp',
+    photoAlt: 'Harsh Mahajan — Student at Rashmi Kathpal Commerce Institute',
+    programNote: 'Student [CONFIRM COURSE / BATCH WITH RASHMI]',
+  },
+  {
+    id: 'gurtaj-ghuman',
+    name: 'Gurtaj Ghuman',
+    photoPath: '/images/students/student-3.webp',
+    photoAlt: 'Gurtaj Ghuman — Student at Rashmi Kathpal Commerce Institute',
+    programNote: 'Student [CONFIRM COURSE / BATCH WITH RASHMI]',
+  },
+  {
+    id: 'aditya-verma',
+    name: 'Aditya Verma',
+    photoPath: '/images/students/student-4.webp',
+    photoAlt: 'Aditya Verma — Student at Rashmi Kathpal Commerce Institute',
+    programNote: 'Student [CONFIRM COURSE / BATCH WITH RASHMI]',
+  },
+  {
+    id: 'lakshmi',
+    name: 'Lakshmi',
+    photoPath: '/images/students/student-5.webp',
+    photoAlt: 'Lakshmi — Student at Rashmi Kathpal Commerce Institute',
+    programNote: 'Student [CONFIRM COURSE / BATCH WITH RASHMI]',
+  },
+  {
+    id: 'tasham-lubana',
+    name: 'Tasham Lubana',
+    photoPath: '/images/students/student-6.webp',
+    photoAlt: 'Tasham Lubana — Student at Rashmi Kathpal Commerce Institute',
+    programNote: 'Student [CONFIRM COURSE / BATCH WITH RASHMI]',
+  },
+  {
+    id: 'diya',
+    name: 'Diya',
+    photoPath: '/images/students/student-7.webp',
+    photoAlt: 'Diya — Student at Rashmi Kathpal Commerce Institute',
+    programNote: 'Student [CONFIRM COURSE / BATCH WITH RASHMI]',
+  },
+  {
+    id: 'panya-chopra',
+    name: 'Panya Chopra',
+    photoPath: '/images/students/student-8.webp',
+    photoAlt: 'Panya Chopra — Student at Rashmi Kathpal Commerce Institute',
+    programNote: 'Student [CONFIRM COURSE / BATCH WITH RASHMI]',
+  },
+  {
+    id: 'pranav-seth',
+    name: 'Pranav Seth',
+    photoPath: '/images/students/student-9.webp',
+    photoAlt: 'Pranav Seth — Student at Rashmi Kathpal Commerce Institute',
+    programNote: 'Student [CONFIRM COURSE / BATCH WITH RASHMI]',
+  },
+  {
+    id: 'tanishka-gupta',
+    name: 'Tanishka Gupta',
+    photoPath: '/images/students/student-10.webp',
+    photoAlt: 'Tanishka Gupta — Student at Rashmi Kathpal Commerce Institute',
+    programNote: 'Student [CONFIRM COURSE / BATCH WITH RASHMI]',
+  },
+  {
+    id: 'nidhi',
+    name: 'Nidhi',
+    photoPath: '/images/students/student-11.webp',
+    photoAlt: 'Nidhi — Student at Rashmi Kathpal Commerce Institute',
+    programNote: 'Student [CONFIRM COURSE / BATCH WITH RASHMI]',
+  },
+];

@@ -31,6 +31,7 @@ import { FinalCtaButtons, HeroButtons, TestimonialsShowcase } from '@/components
 import { JsonLd, getFaqSchema } from '@/components/JsonLd';
 import { LeadMagnetSection } from '@/components/LeadMagnetSection';
 import { TeamSection } from '@/components/TeamSection';
+import { StudentsSection } from '@/components/StudentsSection';
 
 export const metadata: Metadata = {
   title: 'CA Rashmi Kathpal — CA Coaching in Jalandhar, Class 11–12 & Global Finance',
@@ -308,6 +309,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Section 7b: Students Gallery */}
+      <StudentsSection surface="tint" />
 
       {/* Section 8: Testimonials */}
       <section className="section section-surface" id="testimonials">

@@ -1236,3 +1236,69 @@ textarea.field-control {
   border-color: var(--color-brand-blue);
   color: var(--color-brand-blue);
 }
+
+/* Students Portrait Gallery */
+.students-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+}
+
+@media (min-width: 480px) {
+  .students-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .students-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .students-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.student-card {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  gap: 0;
+}
+
+.student-photo-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 400 / 440;
+  background-color: var(--color-surface-tint);
+  border-bottom: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.student-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.student-card-caption {
+  padding: var(--space-4);
+  display: grid;
+  gap: 0.2rem;
+}
+
+.student-name {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.student-meta {
+  font-size: 0.8125rem;
+  color: var(--color-ink-muted);
+}

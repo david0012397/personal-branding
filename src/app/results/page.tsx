@@ -4,6 +4,7 @@ import { ArrowRight, ShieldCheck } from 'lucide-react';
 import { resultSlots } from '@/data/socialProof';
 import { siteConfig } from '@/data/siteConfig';
 import { TestimonialsShowcase } from '@/components/HomeClientSections';
+import { StudentsSection } from '@/components/StudentsSection';
 
 export const metadata: Metadata = {
   title: 'Verified Results & Student Reviews | CA Rashmi Kathpal',
@@ -68,6 +69,8 @@ export default function ResultsPage() {
           </p>
         </div>
       </section>
+
+      <StudentsSection surface="tint" />
 
       <section className="section section-surface">
         <div className="container">
