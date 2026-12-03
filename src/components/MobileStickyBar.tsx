@@ -7,7 +7,7 @@ import { useBookingModal } from './BookingProvider';
 import { trackEvent } from '@/lib/analytics';
 
 export function MobileStickyBar() {
-  const { openDemoModal } = useBookingModal();
+  const { openBusinessModal } = useBookingModal();
 
   return (
     <div className="mobile-sticky-bar" role="region" aria-label="Quick contact actions">
@@ -26,7 +26,7 @@ export function MobileStickyBar() {
       </a>
 
       <a
-        href={buildWhatsAppUrl("Namaste Rashmi Ma'am, I'd like details about upcoming batches.")}
+        href={buildWhatsAppUrl("Hello CA Rashmi Kathpal, we'd like to discuss CA / CPA accounting work.")}
         target="_blank"
         rel="noopener noreferrer"
         className="mobile-bar-btn"
@@ -47,10 +47,10 @@ export function MobileStickyBar() {
           backgroundColor: 'var(--color-navy)',
           color: 'var(--color-on-navy)',
         }}
-        onClick={() => openDemoModal('CA Foundation')}
+        onClick={() => openBusinessModal()}
       >
         <CalendarCheck size={16} aria-hidden="true" />
-        <span>Free Demo</span>
+        <span>Consult</span>
       </button>
     </div>
   );

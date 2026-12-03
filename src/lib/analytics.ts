@@ -7,12 +7,14 @@ declare global {
 
 export type AnalyticsEventName =
   | 'book_demo_click'
+  | 'consultation_click'
   | 'whatsapp_click'
   | 'call_click'
   | 'course_card_click'
   | 'lead_magnet_submit'
   | 'lead_magnet_download'
   | 'enquiry_form_submit'
+  | 'business_enquiry_submit'
   | 'waitlist_submit'
   | 'teacher_apply_submit'
   | 'platform_cta_click';

@@ -9,21 +9,21 @@ import { testimonialSlots } from '@/data/socialProof';
 import { trackEvent } from '@/lib/analytics';
 
 export function HeroButtons() {
-  const { openDemoModal } = useBookingModal();
+  const { openBusinessModal } = useBookingModal();
 
   return (
     <div className="hero-actions">
       <button
         type="button"
         className="btn btn-primary"
-        onClick={() => openDemoModal('CA Foundation')}
+        onClick={() => openBusinessModal()}
       >
         <CalendarCheck size={18} aria-hidden="true" />
-        <span>Book a free demo</span>
+        <span>Request business consultation</span>
       </button>
 
       <a
-        href={buildWhatsAppUrl("Namaste Rashmi Ma'am, I visited your website and want details on upcoming batches.")}
+        href={buildWhatsAppUrl("Hello CA Rashmi Kathpal, our business would like to discuss CA / CPA accounting or advisory support.")}
         target="_blank"
         rel="noopener noreferrer"
         className="btn btn-whatsapp"
@@ -94,21 +94,21 @@ export function TestimonialsShowcase() {
 }
 
 export function FinalCtaButtons() {
-  const { openDemoModal } = useBookingModal();
+  const { openBusinessModal } = useBookingModal();
 
   return (
     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
       <button
         type="button"
         className="btn btn-gold"
-        onClick={() => openDemoModal('CA Foundation')}
+        onClick={() => openBusinessModal()}
       >
         <CalendarCheck size={18} aria-hidden="true" />
-        <span>Book a free demo</span>
+        <span>Request consultation</span>
       </button>
 
       <a
-        href={buildWhatsAppUrl("Namaste Rashmi Ma'am, please share batch details and timings.")}
+        href={buildWhatsAppUrl("Hello CA Rashmi Kathpal, we'd like to discuss CA / CPA accounting or advisory work.")}
         target="_blank"
         rel="noopener noreferrer"
         className="btn btn-whatsapp"

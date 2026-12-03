@@ -10,10 +10,9 @@ import { trackEvent } from '@/lib/analytics';
 
 const NAV_ITEMS = [
   { href: '/', label: 'Home' },
-  { href: '/about/', label: 'About' },
-  { href: '/courses/', label: 'Courses' },
-  { href: '/results/', label: 'Results' },
-  { href: '/learn/', label: 'Learn' },
+  { href: '/about/', label: 'About & Credentials' },
+  { href: '/#team', label: 'Team' },
+  { href: '/courses/', label: 'Academy' },
   { href: '/platform/', label: '1-to-1 Platform' },
   { href: '/contact/', label: 'Contact' },
 ];
@@ -21,7 +20,7 @@ const NAV_ITEMS = [
 export function BrandHeader() {
   const pathname = usePathname() || '/';
   const drawerRef = useRef<HTMLDialogElement | null>(null);
-  const { openDemoModal } = useBookingModal();
+  const { openBusinessModal } = useBookingModal();
 
   const openDrawer = () => {
     const drawer = drawerRef.current;
@@ -123,10 +122,10 @@ export function BrandHeader() {
             <button
               type="button"
               className="btn btn-primary header-demo-btn"
-              onClick={() => openDemoModal('CA Foundation')}
+              onClick={() => openBusinessModal()}
             >
               <CalendarCheck size={17} aria-hidden="true" />
-              <span>Book a free demo</span>
+              <span>Book Consultation</span>
             </button>
 
             <button
@@ -183,15 +182,15 @@ export function BrandHeader() {
               className="btn btn-primary"
               onClick={() => {
                 closeDrawer();
-                openDemoModal('CA Foundation');
+                openBusinessModal();
               }}
             >
               <CalendarCheck size={17} aria-hidden="true" />
-              <span>Book a free demo</span>
+              <span>Book Consultation</span>
             </button>
 
             <a
-              href={buildWhatsAppUrl("Namaste Rashmi Ma'am, I would like details about your upcoming classes.")}
+              href={buildWhatsAppUrl("Hello CA Rashmi Kathpal, I'd like to discuss CA / CPA advisory or accounting services.")}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-whatsapp"

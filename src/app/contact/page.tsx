@@ -1,17 +1,18 @@
 import type { Metadata } from 'next';
 import { Clock, ExternalLink, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { BusinessEnquiryForm } from '@/components/BusinessEnquiryForm';
 import { CourseEnquiryForm } from '@/components/CourseEnquiryForm';
 import { siteConfig, buildWhatsAppUrl } from '@/data/siteConfig';
 
 export const metadata: Metadata = {
-  title: 'Contact & Book a Free Demo | CA Rashmi Kathpal (Jalandhar & Online)',
+  title: 'Contact & Business Consultation | CA Rashmi Kathpal (CA, US CPA, CPA Australia)',
   description:
-    'Visit Rashmi Kathpal Commerce Institute in Krishna Nagar, Jalandhar or connect on WhatsApp (+91 96462 00266) to book a free demo for CA Foundation, CA Inter or Class 11–12 Commerce.',
+    'Connect with CA Rashmi Kathpal for domestic and international CA, US CPA, CPA Australia, Canadian accounting, or advisory engagements—or book a part-time coaching demo in Jalandhar.',
   alternates: { canonical: '/contact/' },
   openGraph: {
-    title: 'Contact CA Rashmi Kathpal — Krishna Nagar, Jalandhar',
+    title: 'Contact CA Rashmi Kathpal — Business Consultation & Practice Office',
     description:
-      'Call, WhatsApp, or book a free demo lecture for CA Foundation, CA Intermediate, Class 11–12 CBSE & Global Certifications.',
+      'Submit a CA / CPA accounting work enquiry or connect directly via WhatsApp (+91 96462 00266).',
     url: '/contact/',
   },
 };
@@ -22,10 +23,10 @@ export default function ContactPage() {
       <section className="section-tight section-paper">
         <div className="container">
           <div className="section-header">
-            <span className="section-kicker">Contact &amp; Admissions</span>
-            <h1>Speak directly with CA Rashmi Kathpal’s team</h1>
+            <span className="section-kicker">Contact &amp; Consultations</span>
+            <h1>Connect with CA Rashmi Kathpal &amp; her practice team</h1>
             <p className="section-lead">
-              Book a free demo lecture, confirm current batch timings in Krishna Nagar, Jalandhar, or ask which course track fits your school/college schedule.
+              For domestic or overseas accounting, US CPA, CPA Australia, Canadian firm support, or Indian CA advisory, submit the business enquiry form below.
             </p>
           </div>
 
@@ -53,7 +54,7 @@ export default function ContactPage() {
                       <dd style={{ margin: 0, display: 'grid', gap: '0.35rem' }}>
                         <span>{siteConfig.contact.whatsappDisplay}</span>
                         <a
-                          href={buildWhatsAppUrl("Namaste Rashmi Ma'am, I'd like details about classes and demo timings.")}
+                          href={buildWhatsAppUrl("Hello CA Rashmi Kathpal, our business would like to discuss CA / CPA accounting services.")}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="btn btn-whatsapp"
@@ -82,7 +83,7 @@ export default function ContactPage() {
                   <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                     <MapPin size={18} aria-hidden="true" style={{ color: 'var(--color-brand-blue)', flexShrink: 0, marginTop: '3px' }} />
                     <div>
-                      <dt style={{ fontWeight: 700, color: 'var(--color-navy)' }}>Institute Address</dt>
+                      <dt style={{ fontWeight: 700, color: 'var(--color-navy)' }}>Practice Office</dt>
                       <dd style={{ margin: 0, color: 'var(--color-ink-muted)' }}>{siteConfig.contact.addressFull}</dd>
                     </div>
                   </div>
@@ -90,7 +91,7 @@ export default function ContactPage() {
                   <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                     <Clock size={18} aria-hidden="true" style={{ color: 'var(--color-brand-blue)', flexShrink: 0, marginTop: '3px' }} />
                     <div>
-                      <dt style={{ fontWeight: 700, color: 'var(--color-navy)' }}>Counselling &amp; Office Hours</dt>
+                      <dt style={{ fontWeight: 700, color: 'var(--color-navy)' }}>Office Hours</dt>
                       <dd style={{ margin: 0, color: 'var(--color-ink-muted)' }}>{siteConfig.contact.hours}</dd>
                     </div>
                   </div>
@@ -124,17 +125,31 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="card">
-              <h2 style={{ marginBottom: '0.5rem' }}>Course Enquiry &amp; Free Demo Form</h2>
-              <p style={{ fontSize: '0.9375rem', color: 'var(--color-ink-muted)', marginBottom: '0.5rem' }}>
-                Select your course below and tell us your city and current class/attempt.
+            <div className="card" id="business-enquiry">
+              <span className="badge badge-blue">For Businesses &amp; Overseas Firms</span>
+              <h2 style={{ marginTop: '0.25rem' }}>Business, CA &amp; CPA Work Enquiry</h2>
+              <p style={{ fontSize: '0.9375rem', color: 'var(--color-ink-muted)' }}>
+                Tell us your jurisdiction, accounting software, and project scope to schedule an introductory discussion with CA Rashmi Kathpal.
               </p>
-              <CourseEnquiryForm
-                formId="contact-page-enquiry-form"
-                initialCourse="CA Foundation"
-                source="contact_page"
-              />
+              <BusinessEnquiryForm formId="contact-business-enquiry-form" source="contact_business" />
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section section-surface" id="student-demo-enquiry">
+        <div className="container-narrow">
+          <div className="card">
+            <span className="badge badge-gold">The Academy Corner · Part-Time Coaching</span>
+            <h2 style={{ marginTop: '0.25rem' }}>Student &amp; Parent Coaching Enquiry</h2>
+            <p style={{ fontSize: '0.9375rem', color: 'var(--color-ink-muted)', marginBottom: '0.5rem' }}>
+              Looking for part-time CA Foundation, CA Intermediate, or Class 11–12 CBSE batches in Jalandhar or live online? Request a free demo here.
+            </p>
+            <CourseEnquiryForm
+              formId="contact-page-enquiry-form"
+              initialCourse="CA Foundation"
+              source="contact_page"
+            />
           </div>
         </div>
       </section>

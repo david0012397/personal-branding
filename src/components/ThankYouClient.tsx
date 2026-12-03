@@ -10,6 +10,11 @@ import { trackEvent } from '@/lib/analytics';
 interface StoredSubmission {
   type?: string;
   name?: string;
+  company?: string;
+  country?: string;
+  service?: string;
+  software?: string;
+  scope?: string;
   phone?: string;
   email?: string;
   course?: string;
@@ -52,8 +57,11 @@ export function ThankYouClient() {
   const isGuide = typeParam === 'guide';
   const isWaitlist = typeParam === 'waitlist';
   const isTeacher = typeParam === 'teacher';
+  const isBusiness = typeParam === 'business';
 
-  const whatsappSummary = isWaitlist
+  const whatsappSummary = isBusiness
+    ? `Hello CA Rashmi Kathpal, we submitted a business work enquiry for "${submission?.service || courseParam}". Name: ${submission?.name || ''}, Company: ${submission?.company || ''}, Country: ${submission?.country || ''}, Software: ${submission?.software || ''}.`
+    : isWaitlist
     ? `Namaste Rashmi Ma'am, I joined the 1-to-1 platform waitlist for ${submission?.exam || courseParam}. Name: ${submission?.name || 'Student'}`
     : isTeacher
     ? `Namaste Rashmi Ma'am, I submitted a chapter-expert teaching application for ${submission?.exam || courseParam}. Name: ${submission?.name || 'Educator'}`
@@ -61,7 +69,9 @@ export function ThankYouClient() {
     ? `Namaste Rashmi Ma'am, I just downloaded "${matchedGuide.title}" and wanted to connect.`
     : `Namaste Rashmi Ma'am, I just submitted an enquiry for ${submission?.course || courseParam || 'your classes'}. Name: ${submission?.name || ''}, Class/Level: ${submission?.level || ''}, City: ${submission?.city || ''}, Mode: ${submission?.mode || ''}.`;
 
-  const heading = isGuide
+  const heading = isBusiness
+    ? 'Consultation request received'
+    : isGuide
     ? 'Your study guide is unlocked'
     : isWaitlist
     ? 'Waitlist request recorded'
@@ -112,10 +122,28 @@ export function ThankYouClient() {
               <dd style={{ display: 'inline', margin: 0 }}>{submission.name}</dd>
             </div>
           )}
-          {(submission.course || submission.exam || courseParam) && (
+          {submission.company && (
             <div>
-              <dt style={{ display: 'inline', fontWeight: 700 }}>Track / Exam: </dt>
-              <dd style={{ display: 'inline', margin: 0 }}>{submission.course || submission.exam || courseParam}</dd>
+              <dt style={{ display: 'inline', fontWeight: 700 }}>Company / Firm: </dt>
+              <dd style={{ display: 'inline', margin: 0 }}>{submission.company}</dd>
+            </div>
+          )}
+          {submission.country && (
+            <div>
+              <dt style={{ display: 'inline', fontWeight: 700 }}>Jurisdiction: </dt>
+              <dd style={{ display: 'inline', margin: 0 }}>{submission.country}</dd>
+            </div>
+          )}
+          {submission.software && (
+            <div>
+              <dt style={{ display: 'inline', fontWeight: 700 }}>Software: </dt>
+              <dd style={{ display: 'inline', margin: 0 }}>{submission.software}</dd>
+            </div>
+          )}
+          {(submission.service || submission.course || submission.exam || courseParam) && (
+            <div>
+              <dt style={{ display: 'inline', fontWeight: 700 }}>Service / Track: </dt>
+              <dd style={{ display: 'inline', margin: 0 }}>{submission.service || submission.course || submission.exam || courseParam}</dd>
             </div>
           )}
           {submission.level && (

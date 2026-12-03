@@ -26,10 +26,10 @@ export const siteConfig = {
     mapsUrl: 'https://maps.google.com/?q=Krishna+Nagar,+Jalandhar,+Punjab',
   },
   announcement: {
-    dateLabel: 'Dec 2026 [CONFIRM]',
-    text: 'Admissions open: CA Foundation, CA Inter & Class 11–12 Accountancy batches (Jalandhar & Online) [CONFIRM DATES]',
-    ctaLabel: 'View batches',
-    ctaHref: '/courses/',
+    dateLabel: 'Practice & Advisory',
+    text: 'CA Rashmi Kathpal (CA, US CPA, CPA Australia) · Accepting domestic & international accounting, CPA & advisory engagements [CONFIRM AVAILABILITY]',
+    ctaLabel: 'Request consultation',
+    ctaHref: '/contact/#business-enquiry',
   },
   social: {
     facebook: {
@@ -54,6 +54,7 @@ export const siteConfig = {
     },
   },
   forms: {
+    businessEndpoint: process.env.NEXT_PUBLIC_BUSINESS_FORM_ENDPOINT || '',
     enquiryEndpoint: process.env.NEXT_PUBLIC_ENQUIRY_FORM_ENDPOINT || '',
     waitlistEndpoint: process.env.NEXT_PUBLIC_PLATFORM_WAITLIST_ENDPOINT || '',
     teacherApplyEndpoint: process.env.NEXT_PUBLIC_TEACHER_APPLY_ENDPOINT || '',
