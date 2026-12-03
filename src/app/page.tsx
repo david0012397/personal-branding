@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   Clock,
   ExternalLink,
+  Globe2,
   Mail,
   MapPin,
   Phone,
@@ -23,7 +24,6 @@ import {
   credentialsTimeline,
   resultSlots,
   teachingMethodPillars,
-  trustMetrics,
   youtubeSlots,
 } from '@/data/socialProof';
 import { FaqAccordion } from '@/components/FaqAccordion';
@@ -34,36 +34,53 @@ import { TeamSection } from '@/components/TeamSection';
 import { StudentsSection } from '@/components/StudentsSection';
 
 export const metadata: Metadata = {
-  title: 'CA Rashmi Kathpal — CA Coaching in Jalandhar, Class 11–12 & Global Finance',
+  title: 'CA Rashmi Kathpal — CA, US CPA & CPA Australia | Accounting Practice & Mentorship',
   description:
-    'Learn Accounting and Finance from CA Rashmi Kathpal (CA, US CPA, CPA Australia) in Krishna Nagar, Jalandhar & online. CA Foundation, CA Intermediate & CBSE Class 11–12 coaching.',
+    'CA Rashmi Kathpal is a triple-qualified Chartered Accountant (CA), US CPA, and CPA Australia leading Indian & international accounting practice, team advisory, and part-time CA/Commerce mentorship.',
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'Learn Accounting and Finance from a CA, US CPA and CPA Australia',
+    title: 'CA Rashmi Kathpal — Chartered Accountant, US CPA & CPA Australia',
     description:
-      'Concept-first CA Foundation, CA Intermediate & CBSE Class 11–12 Accountancy, Economics and Business Studies coaching in Jalandhar and online.',
+      'Triple-qualified accounting leader and team with Indian, US, Canadian, and Australian accounting experience, plus part-time CA & Commerce mentorship.',
     url: '/',
   },
 };
 
+const authorityMetrics = [
+  {
+    value: 'CA · US CPA · CPA Australia',
+    label: 'Triple global accreditation across Indian AS/Ind AS, US GAAP & IFRS/AASB',
+  },
+  {
+    value: 'Since 2013',
+    label: 'Active accounting practice & mentorship [CONFIRM START YEAR WITH RASHMI]',
+  },
+  {
+    value: '3–15 Years Team Depth',
+    label: 'Indian & foreign accounting, Canadian firm experience & Catpro, Tally, QuickBooks, Marg, Busy',
+  },
+];
+
 export default function HomePage() {
+  const localCoachingCourses = courses.filter((c) => c.slug !== 'ca-final' && c.slug !== 'global-certifications');
+
   return (
     <>
       <JsonLd data={getFaqSchema(generalFaqs)} />
 
-      {/* Section 2: Hero (Section 1 Announcement Bar is in BrandHeader) */}
+      {/* Section 2: Hero — Rashmi Kathpal as Primary International Brand Authority */}
       <section className="hero-section fade-enter">
         <div className="container hero-grid">
           <div className="hero-copy">
-            <h1>Learn Accounting and Finance from a CA, US CPA and CPA Australia</h1>
+            <h1>CA Rashmi Kathpal — Chartered Accountant, US CPA &amp; CPA Australia</h1>
 
             <p className="hero-promise">
-              I teach CA Foundation, CA Intermediate, and Class 11–12 Commerce in Jalandhar and online—so you build lasting concept clarity instead of memorising entries.
+              I lead an accounting and advisory practice backed by triple global credentials and an experienced cross-border team—trusted by international businesses, Canadian firms, and dedicated finance learners.
             </p>
 
             <HeroButtons />
 
-            <ul className="credential-chips" aria-label="Verified credentials and location">
+            <ul className="credential-chips" aria-label="Verified credentials and global standards">
               <li className="credential-chip">
                 <Award size={15} aria-hidden="true" style={{ color: 'var(--color-brand-blue)' }} />
                 <span>Chartered Accountant (CA)</span>
@@ -77,8 +94,8 @@ export default function HomePage() {
                 <span>CPA Australia</span>
               </li>
               <li className="credential-chip">
-                <MapPin size={15} aria-hidden="true" style={{ color: 'var(--color-teal-accessible)' }} />
-                <span>Krishna Nagar, Jalandhar · Online</span>
+                <Globe2 size={15} aria-hidden="true" style={{ color: 'var(--color-teal-accessible)' }} />
+                <span>India · US · Canada · Australia Standards</span>
               </li>
             </ul>
           </div>
@@ -92,7 +109,7 @@ export default function HomePage() {
               />
               <img
                 src={assetPath('/images/rashmi-kathpal.jpg')}
-                alt="CA Rashmi Kathpal seated at her desk in Jalandhar—Chartered Accountant, US CPA, and CPA Australia educator"
+                alt="CA Rashmi Kathpal — Chartered Accountant, US CPA, and CPA Australia"
                 width={1005}
                 height={1024}
                 fetchPriority="high"
@@ -100,112 +117,55 @@ export default function HomePage() {
               />
             </picture>
             <div className="hero-portrait-caption">
-              <span>Founder, Rashmi Kathpal Commerce Institute (“Accounts Expert”)</span>
-              <span>In teaching &amp; practice since 2013 <span className="confirm-tag">[CONFIRM]</span></span>
+              <span>CA Rashmi Kathpal · Founder &amp; Principal</span>
+              <span>Practice &amp; Mentorship since 2013 <span className="confirm-tag">[CONFIRM]</span></span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Section 3: Trust Strip */}
-      <section className="trust-strip" aria-label="Experience and verification summary">
+      {/* Section 3: Authority & Achievements Strip */}
+      <section className="trust-strip" aria-label="Credentials and international practice summary">
         <div className="container">
           <div className="trust-grid">
-            {trustMetrics.map((metric) => (
-              <div key={metric.label} className="trust-item">
-                <div className="trust-value">{metric.value}</div>
-                <p className="trust-label">
-                  {metric.label} <span className="confirm-tag">{metric.confirmFlag}</span>
-                </p>
+            {authorityMetrics.map((metric) => (
+              <div key={metric.value} className="trust-item">
+                <div className="trust-value" style={{ fontSize: 'clamp(1.15rem, 1rem + 0.5vw, 1.45rem)' }}>
+                  {metric.value}
+                </div>
+                <p className="trust-label">{metric.label}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Section 4: Courses Grid */}
-      <section className="section section-paper" id="courses">
-        <div className="container">
-          <div className="section-header">
-            <span className="section-kicker">
-              <BookOpen size={17} aria-hidden="true" />
-              <span>Courses &amp; Mentorship</span>
-            </span>
-            <h2>Structured batches for CA aspirants and Class 11–12 students</h2>
-            <p className="section-lead">
-              Every course lists clearly who it is meant for, offline/online mode, and current batch status. Hinglish classroom explanations help Punjab and North India students grasp dense accounting rules quickly.
-            </p>
-          </div>
-
-          <div className="grid-3">
-            {courses.map((course) => (
-              <article key={course.slug} className="card card-interactive">
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem' }}>
-                  <span className="badge badge-blue">{course.category}</span>
-                  <span style={{ fontSize: '0.8125rem', color: 'var(--color-ink-muted)', fontWeight: 600 }}>
-                    {course.shortTitle}
-                  </span>
-                </div>
-
-                <h3 style={{ fontSize: '1.375rem' }}>{course.title}</h3>
-                <p style={{ color: 'var(--color-ink-muted)', fontSize: '0.9375rem' }}>{course.summary}</p>
-
-                <dl style={{ margin: 0, display: 'grid', gap: '0.5rem', fontSize: '0.875rem', paddingTop: '0.5rem', borderTop: '1px solid var(--color-border)' }}>
-                  <div>
-                    <dt style={{ fontWeight: 700, color: 'var(--color-navy)', display: 'inline' }}>Who it is for: </dt>
-                    <dd style={{ margin: 0, display: 'inline', color: 'var(--color-ink-muted)' }}>{course.audience}</dd>
-                  </div>
-                  <div>
-                    <dt style={{ fontWeight: 700, color: 'var(--color-navy)', display: 'inline' }}>Mode: </dt>
-                    <dd style={{ margin: 0, display: 'inline', color: 'var(--color-ink-muted)' }}>{course.mode}</dd>
-                  </div>
-                  <div>
-                    <dt style={{ fontWeight: 700, color: 'var(--color-navy)', display: 'inline' }}>Batch status: </dt>
-                    <dd style={{ margin: 0, display: 'inline', color: 'var(--color-teal-accessible)', fontWeight: 600 }}>
-                      {course.batchStatus}
-                    </dd>
-                  </div>
-                </dl>
-
-                <div style={{ marginTop: 'auto', paddingTop: '0.5rem' }}>
-                  <Link href={`/courses/${course.slug}/`} className="btn btn-primary" style={{ width: '100%' }}>
-                    <span>View {course.shortTitle} syllabus &amp; fees</span>
-                    <ArrowRight size={16} aria-hidden="true" />
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Section 5: Meet Rashmi */}
+      {/* Section 4: Rashmi's Achievements & Practice Authority */}
       <section className="section section-surface" id="meet-rashmi">
         <div className="container">
           <div className="grid-2" style={{ alignItems: 'start' }}>
             <div style={{ display: 'grid', gap: '1.25rem' }}>
-              <span className="section-kicker">Meet Rashmi</span>
-              <h2>Why I teach accounting the way practitioners use it</h2>
+              <span className="section-kicker">Achievements &amp; Leadership</span>
+              <h2>Why international businesses and finance professionals trust my practice</h2>
               <p style={{ color: 'var(--color-ink)' }}>
-                I started Rashmi Kathpal Commerce Institute in Krishna Nagar, Jalandhar because too many bright commerce students drop out of CA or fear Class 12 Accountancy—not because they lack intelligence, but because nobody slowed down to explain the <em>why</em> behind a ledger entry.
+                Earning Chartered Accountancy (ICAI), US CPA, and CPA Australia credentials required mastering Indian Accounting Standards (Ind AS/AS), US GAAP, and IFRS/AASB—not just on paper, but across real client reporting, tax compliance, and cross-border accounting workflows.
               </p>
               <p style={{ color: 'var(--color-ink-muted)' }}>
-                Over more than a decade of teaching alongside active CA practice <span className="confirm-tag">[CONFIRM START YEAR 2013]</span>, earning my CA, US CPA, and CPA Australia credentials showed me that whether you read Indian Accounting Standards, US GAAP, or IFRS, the underlying business logic stays consistent when taught honestly.
+                Since 2013 <span className="confirm-tag">[CONFIRM START YEAR]</span>, I have built a disciplined practice in Jalandhar supported by senior accounting and legal-commerce professionals who handle both domestic Indian compliance and international client engagements—including Canadian firms.
               </p>
 
-              {/* Intro Video Placeholder Slot */}
               <div className="card card-tint">
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.625rem', fontWeight: 700, color: 'var(--color-navy)' }}>
                   <PlayCircle size={20} aria-hidden="true" style={{ color: 'var(--color-brand-blue)' }} />
-                  <span>2-Minute Intro Video from CA Rashmi Kathpal</span>
+                  <span>2-Minute Leadership &amp; Practice Intro Video</span>
                 </div>
                 <p style={{ fontSize: '0.9375rem', color: 'var(--color-ink-muted)' }}>
-                  Video slot ready for Rashmi’s recorded welcome message in English/Hinglish explaining her classroom approach and upcoming batches.{' '}
+                  Video slot ready for CA Rashmi Kathpal’s recorded welcome introducing her credentials, international team capabilities, and mentorship philosophy.{' '}
                   <span className="confirm-tag">[SUPPLY INTRO VIDEO / YOUTUBE URL]</span>
                 </p>
                 <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
                   <Link href="/about/" className="btn btn-outline">
-                    <span>Read my full story</span>
+                    <span>Full credentials &amp; story</span>
                     <ArrowRight size={16} aria-hidden="true" />
                   </Link>
                 </div>
@@ -238,104 +198,179 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Section 5b: Practice & Academic Team */}
-      <TeamSection surface="paper" />
+      {/* Section 5: Team Achievements & Software Depth */}
+      <TeamSection surface="tint" />
 
-      {/* Section 6: The Method */}
-      <section className="section section-tint" id="teaching-method">
+      {/* Section 6: Upcoming Global 1-to-1 Chapter Expert Platform */}
+      <section className="section section-navy" data-surface="navy" id="platform-teaser">
         <div className="container">
-          <div className="section-header">
-            <span className="section-kicker">The Method</span>
-            <h2>Five classroom standards parents and students can hold me to</h2>
-            <p className="section-lead">
-              No shortcuts, no rushed slides at exam time, and no false rank promises—just repeatable classroom discipline.
-            </p>
-          </div>
-
-          <div className="grid-3">
-            {teachingMethodPillars.map((pillar) => (
-              <div key={pillar.number} className="card">
-                <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 700, color: 'var(--color-brand-blue)', fontVariantNumeric: 'tabular-nums' }}>
-                  {pillar.number}
-                </div>
-                <h3 style={{ fontSize: '1.25rem' }}>{pillar.title}</h3>
-                <p style={{ color: 'var(--color-ink-muted)', fontSize: '0.9375rem' }}>{pillar.detail}</p>
+          <div className="grid-2" style={{ alignItems: 'center' }}>
+            <div style={{ display: 'grid', gap: '1.25rem' }}>
+              <span className="section-kicker">
+                <Sparkles size={17} aria-hidden="true" />
+                <span>Building Next — Global 1-to-1 Chapter Platform</span>
+              </span>
+              <h2>One tough chapter. One focused hour. One verified master of that chapter.</h2>
+              <p>
+                Extending our practice standards globally, I am building a curated marketplace for <strong>US CPA, CPA Australia, CPA Canada, CFA, and US CMA</strong> candidates—connecting learners 1-to-1 for one hour with vetted specialists who practise and master that exact chapter.
+              </p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
+                <Link href="/platform/#student-waitlist" className="btn btn-gold">
+                  <span>Join student waitlist</span>
+                  <ArrowRight size={16} aria-hidden="true" />
+                </Link>
+                <Link href="/platform/#teach-on-platform" className="btn btn-outline">
+                  <span>Teach on the platform</span>
+                </Link>
               </div>
-            ))}
+            </div>
+
+            <div
+              style={{
+                backgroundColor: 'var(--color-navy-elevated)',
+                border: '1px solid var(--color-on-navy-border)',
+                borderRadius: 'var(--radius-lg)',
+                padding: 'var(--space-6)',
+                display: 'grid',
+                gap: '1rem',
+              }}
+            >
+              <h3 style={{ fontSize: '1.25rem' }}>How the upcoming global platform works</h3>
+              <ul style={{ display: 'grid', gap: '0.875rem', color: 'var(--color-on-navy-muted)', fontSize: '0.9375rem' }}>
+                <li style={{ display: 'flex', gap: '0.625rem', alignItems: 'flex-start' }}>
+                  <CheckCircle2 size={18} aria-hidden="true" style={{ color: 'var(--color-on-navy-gold)', flexShrink: 0, marginTop: '3px' }} />
+                  <span><strong>Targeted 1-to-1 sessions:</strong> Resolve dense chapters like US GAAP Leases, Consolidation, Derivatives, or Entity Tax in 60 focused minutes.</span>
+                </li>
+                <li style={{ display: 'flex', gap: '0.625rem', alignItems: 'flex-start' }}>
+                  <Users size={18} aria-hidden="true" style={{ color: 'var(--color-on-navy-gold)', flexShrink: 0, marginTop: '3px' }} />
+                  <span><strong>Practitioner-led vetting:</strong> Qualified CPAs, CAs, CFAs, and CMAs teach only 1–2 signature chapters they excel at.</span>
+                </li>
+                <li style={{ display: 'flex', gap: '0.625rem', alignItems: 'flex-start' }}>
+                  <ShieldCheck size={18} aria-hidden="true" style={{ color: 'var(--color-on-navy-gold)', flexShrink: 0, marginTop: '3px' }} />
+                  <span><strong>Independent tutoring:</strong> Not affiliated with AICPA, CPA Australia, CPA Canada, CFA Institute, or IMA.</span>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Section 7: Results Wall */}
-      <section className="section section-paper" id="results">
-        <div className="container">
-          <div className="section-header">
+      {/* Section 7: The Academy Corner — Local Part-Time Coaching & Teaching Method */}
+      <section className="section section-paper" id="academy-corner">
+        <div className="container" style={{ display: 'grid', gap: '2.5rem' }}>
+          <div className="section-header" style={{ marginBottom: 0 }}>
             <span className="section-kicker">
-              <ShieldCheck size={17} aria-hidden="true" />
-              <span>Verified Results Policy</span>
+              <BookOpen size={17} aria-hidden="true" />
+              <span>The Academy Corner · Part-Time Local Coaching</span>
             </span>
-            <h2>Verified Results Wall — exam, year, attempt &amp; written consent</h2>
+            <h2>Part-time CA &amp; Commerce coaching in Jalandhar and live online</h2>
             <p className="section-lead">
-              We never publish unverified percentages, anonymous toppers, or blanket pass claims. Every student milestone published here includes the exact exam, year, attempt, and signed student permission.
+              Alongside full-time practice, I personally teach select part-time batches for CA Foundation, CA Intermediate, and CBSE Class 11–12 Accountancy, Economics &amp; Business Studies—focused on concept clarity, structured notes, and regular tests.
             </p>
           </div>
 
-          <div className="grid-2">
-            {resultSlots.map((res) => (
-              <article key={res.id} className="card">
-                <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '0.5rem' }}>
-                  <span className="badge badge-teal">{res.exam}</span>
-                  <span className="confirm-tag">{res.confirmed ? 'Verified' : '[CONFIRM WITH RASHMI]'}</span>
-                </div>
-                <h3 style={{ fontSize: '1.1875rem' }}>{res.studentLabel}</h3>
-                <p style={{ fontSize: '0.9375rem', color: 'var(--color-ink)' }}>{res.highlight}</p>
-                <div style={{ fontSize: '0.875rem', color: 'var(--color-ink-muted)', display: 'grid', gap: '0.25rem' }}>
-                  <div><strong>Year:</strong> {res.year}</div>
-                  <div><strong>Attempt:</strong> {res.attempt}</div>
-                  <div><strong>Consent:</strong> {res.consentNote}</div>
+          <div className="grid-4">
+            {localCoachingCourses.map((course) => (
+              <article key={course.slug} className="card card-interactive">
+                <span className="badge badge-blue">{course.category}</span>
+                <h3 style={{ fontSize: '1.1875rem' }}>{course.shortTitle}</h3>
+                <p style={{ fontSize: '0.875rem', color: 'var(--color-ink-muted)' }}>{course.audience}</p>
+                <div style={{ marginTop: 'auto', paddingTop: '0.5rem' }}>
+                  <Link href={`/courses/${course.slug}/`} className="btn btn-outline" style={{ width: '100%' }}>
+                    <span>Syllabus &amp; batch info</span>
+                    <ArrowRight size={15} aria-hidden="true" />
+                  </Link>
                 </div>
               </article>
             ))}
           </div>
 
-          <div style={{ marginTop: '1.5rem', display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '1rem' }}>
-            <p style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-ink-muted)' }}>
-              {siteConfig.compliance.resultsDisclaimer}
-            </p>
-            <Link href="/results/" className="btn btn-outline">
-              <span>Explore Results &amp; Verification Policy</span>
-              <ArrowRight size={16} aria-hidden="true" />
-            </Link>
+          <div className="card card-tint">
+            <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '1rem', marginBottom: '0.75rem' }}>
+              <h3 style={{ fontSize: '1.25rem' }}>Five Standards Across Every Batch</h3>
+              <Link href="/courses/" style={{ fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
+                <span>View all courses &amp; ICAI scheme</span>
+                <ArrowRight size={15} aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="grid-3">
+              {teachingMethodPillars.slice(0, 3).map((p) => (
+                <div key={p.number} style={{ display: 'grid', gap: '0.25rem' }}>
+                  <strong style={{ color: 'var(--color-navy)', fontSize: '0.9375rem' }}>
+                    {p.number}. {p.title}
+                  </strong>
+                  <p style={{ fontSize: '0.875rem', color: 'var(--color-ink-muted)' }}>{p.detail}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Section 7b: Students Gallery */}
+      {/* Section 8: Students Mentored (Compact Community Showcase) */}
       <StudentsSection surface="tint" />
 
-      {/* Section 8: Testimonials */}
-      <section className="section section-surface" id="testimonials">
-        <div className="container">
-          <div className="section-header">
-            <span className="section-kicker">Student &amp; Parent Voices</span>
-            <h2>Reviews tagged by course—Text, Video &amp; Google Reviews</h2>
-            <p className="section-lead">
-              Filter by course to see what CA Foundation, CA Intermediate, and Class 11–12 families value most. Placeholder slots below await Rashmi’s verified quotes and permissioned Google Reviews.
-            </p>
+      {/* Section 9: Verified Results & Reviews */}
+      <section className="section section-surface" id="results">
+        <div className="container" style={{ display: 'grid', gap: '2.5rem' }}>
+          <div>
+            <div className="section-header">
+              <span className="section-kicker">
+                <ShieldCheck size={17} aria-hidden="true" />
+                <span>Verified Results Policy</span>
+              </span>
+              <h2>Exam outcomes published only with written consent</h2>
+              <p className="section-lead">
+                We never publish unverified percentages, anonymous toppers, or blanket pass claims. Every student milestone published includes exam, year, attempt, and signed permission.
+              </p>
+            </div>
+
+            <div className="grid-2">
+              {resultSlots.slice(0, 2).map((res) => (
+                <article key={res.id} className="card">
+                  <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '0.5rem' }}>
+                    <span className="badge badge-teal">{res.exam}</span>
+                    <span className="confirm-tag">{res.confirmed ? 'Verified' : '[CONFIRM WITH RASHMI]'}</span>
+                  </div>
+                  <h3 style={{ fontSize: '1.125rem' }}>{res.studentLabel}</h3>
+                  <p style={{ fontSize: '0.9375rem', color: 'var(--color-ink)' }}>{res.highlight}</p>
+                  <div style={{ fontSize: '0.875rem', color: 'var(--color-ink-muted)' }}>
+                    <strong>Year:</strong> {res.year} · <strong>Attempt:</strong> {res.attempt}
+                  </div>
+                </article>
+              ))}
+            </div>
+
+            <div style={{ marginTop: '1.25rem', display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '1rem' }}>
+              <p style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-ink-muted)' }}>
+                {siteConfig.compliance.resultsDisclaimer}
+              </p>
+              <Link href="/results/" className="btn btn-outline">
+                <span>View Results &amp; Verification Policy</span>
+                <ArrowRight size={16} aria-hidden="true" />
+              </Link>
+            </div>
           </div>
-          <TestimonialsShowcase />
+
+          <div id="testimonials" style={{ paddingTop: '2rem', borderTop: '1px solid var(--color-border)' }}>
+            <div className="section-header">
+              <span className="section-kicker">Reviews &amp; Feedback</span>
+              <h2>Testimonials tagged by course</h2>
+            </div>
+            <TestimonialsShowcase />
+          </div>
         </div>
       </section>
 
-      {/* Section 9: Free Resources (Lead Magnet + YouTube + Blog) */}
+      {/* Section 10: Free Resources (Lead Magnet + YouTube + Blog) */}
       <section className="section section-tint" id="free-resources">
         <div className="container" style={{ display: 'grid', gap: '3rem' }}>
           <div>
             <div className="section-header">
-              <span className="section-kicker">Free Study Resources</span>
-              <h2>Revision sheets, concept videos &amp; straight-talking articles</h2>
+              <span className="section-kicker">Free Resources</span>
+              <h2>Roadmaps, revision sheets &amp; study articles</h2>
               <p className="section-lead">
-                Download practical formula handbooks, preview upcoming video lessons, or read honest guides on ICAI New Scheme and CBSE Board preparation.
+                Download practical guides for US CPA / CPA Australia planning and CA Foundation preparation, or explore concept videos and articles.
               </p>
             </div>
             <LeadMagnetSection />
@@ -345,7 +380,7 @@ export default function HomePage() {
             <div className="card">
               <h3>Latest YouTube Concept Lessons</h3>
               <p style={{ fontSize: '0.875rem', color: 'var(--color-ink-muted)' }}>
-                Embedded video slots ready for Rashmi’s official YouTube links <span className="confirm-tag">[CONFIRM YOUTUBE CHANNEL]</span>.
+                Video slots ready for Rashmi’s official YouTube links <span className="confirm-tag">[CONFIRM YOUTUBE CHANNEL]</span>.
               </p>
               <ul style={{ display: 'grid', gap: '0.875rem' }}>
                 {youtubeSlots.map((vid) => (
@@ -375,7 +410,7 @@ export default function HomePage() {
             </div>
 
             <div className="card">
-              <h3>Latest Study Guides &amp; Blog</h3>
+              <h3>Latest Articles &amp; Career Perspectives</h3>
               <ul style={{ display: 'grid', gap: '1rem' }}>
                 {articles.map((post) => (
                   <li
@@ -405,66 +440,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Section 10: Global 1-to-1 Platform Teaser */}
-      <section className="section section-navy" data-surface="navy" id="platform-teaser">
-        <div className="container">
-          <div className="grid-2" style={{ alignItems: 'center' }}>
-            <div style={{ display: 'grid', gap: '1.25rem' }}>
-              <span className="section-kicker">
-                <Sparkles size={17} aria-hidden="true" />
-                <span>Building Next — Global 1-to-1 Chapter Platform</span>
-              </span>
-              <h2>One tough chapter. One focused hour. One verified master of that chapter.</h2>
-              <p>
-                Beyond Jalandhar classrooms, I am building a global marketplace for <strong>US CPA, CPA Australia, CPA Canada, CFA, and US CMA</strong> candidates. Instead of buying a 400-hour bundle for two difficult topics, book one hour 1-to-1 with an expert who teaches only the chapters they practise and master.
-              </p>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
-                <Link href="/platform/#student-waitlist" className="btn btn-gold">
-                  <span>Join student waitlist</span>
-                  <ArrowRight size={16} aria-hidden="true" />
-                </Link>
-                <Link href="/platform/#teach-on-platform" className="btn btn-outline">
-                  <span>Teach on the platform</span>
-                </Link>
-              </div>
-            </div>
-
-            <div
-              style={{
-                backgroundColor: 'var(--color-navy-elevated)',
-                border: '1px solid var(--color-on-navy-border)',
-                borderRadius: 'var(--radius-lg)',
-                padding: 'var(--space-6)',
-                display: 'grid',
-                gap: '1rem',
-              }}
-            >
-              <h3 style={{ fontSize: '1.25rem' }}>How the upcoming platform works</h3>
-              <ul style={{ display: 'grid', gap: '0.875rem', color: 'var(--color-on-navy-muted)', fontSize: '0.9375rem' }}>
-                <li style={{ display: 'flex', gap: '0.625rem', alignItems: 'flex-start' }}>
-                  <CheckCircle2 size={18} aria-hidden="true" style={{ color: 'var(--color-on-navy-gold)', flexShrink: 0, marginTop: '3px' }} />
-                  <span><strong>Targeted 1-to-1 sessions:</strong> Pick the exact chapter—such as US GAAP Leases, Consolidation, Derivatives, or Cost Variance—and resolve it in 60 minutes.</span>
-                </li>
-                <li style={{ display: 'flex', gap: '0.625rem', alignItems: 'flex-start' }}>
-                  <Users size={18} aria-hidden="true" style={{ color: 'var(--color-on-navy-gold)', flexShrink: 0, marginTop: '3px' }} />
-                  <span><strong>Chapter-vetted educators:</strong> Practicing CPAs, CAs, CFAs, and CMAs apply to teach only 1–2 signature chapters they have mastered.</span>
-                </li>
-                <li style={{ display: 'flex', gap: '0.625rem', alignItems: 'flex-start' }}>
-                  <ShieldCheck size={18} aria-hidden="true" style={{ color: 'var(--color-on-navy-gold)', flexShrink: 0, marginTop: '3px' }} />
-                  <span><strong>Independent tutoring:</strong> Not affiliated with AICPA, CPA Australia, CPA Canada, CFA Institute, or IMA.</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Section 11: FAQs */}
       <section className="section section-paper" id="faq">
         <div className="container-narrow">
           <div className="section-header">
-            <span className="section-kicker">Questions Parents &amp; Students Ask</span>
-            <h2 id="home-faq-heading">Frequently asked questions</h2>
+            <span className="section-kicker">Frequently Asked Questions</span>
+            <h2 id="home-faq-heading">Questions from businesses, parents &amp; students</h2>
           </div>
           <FaqAccordion items={generalFaqs} labelId="home-faq-heading" />
         </div>
@@ -475,9 +456,9 @@ export default function HomePage() {
         <div className="container">
           <div className="grid-2" style={{ alignItems: 'center' }}>
             <div style={{ display: 'grid', gap: '1.25rem' }}>
-              <h2>Ready to see if my teaching style fits you?</h2>
+              <h2>Connect with CA Rashmi Kathpal &amp; her team</h2>
               <p className="section-lead">
-                Attend a free introductory session offline in Krishna Nagar, Jalandhar or live online. Talk directly with me before choosing a batch.
+                Reach out for international or domestic accounting collaboration, global CPA/CA mentoring, or a part-time coaching demo in Jalandhar.
               </p>
               <FinalCtaButtons />
             </div>

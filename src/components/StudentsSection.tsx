@@ -17,11 +17,11 @@ export function StudentsSection({ surface = 'surface' }: { surface?: 'paper' | '
         <div className="section-header">
           <span className="section-kicker">
             <GraduationCap size={17} aria-hidden="true" />
-            <span>Our Students</span>
+            <span>The Academy Corner · Students Mentored</span>
           </span>
-          <h2>Students learning at Rashmi Kathpal Commerce Institute</h2>
+          <h2>Students mentored through part-time coaching</h2>
           <p className="section-lead">
-            A look at the learners building their commerce and CA foundations with us. Course, year, and consent tags can be updated individually as records are confirmed.
+            Alongside my international accounting practice, I mentor select part-time commerce and CA batches in Jalandhar. Here are students from our community.
           </p>
         </div>
 
