@@ -27,7 +27,6 @@ import { FaqAccordion } from '@/components/FaqAccordion';
 import { FinalCtaButtons, HeroButtons } from '@/components/HomeClientSections';
 import { JsonLd, getFaqSchema } from '@/components/JsonLd';
 import { TeamSection } from '@/components/TeamSection';
-import { StudentsSection } from '@/components/StudentsSection';
 
 export const metadata: Metadata = {
   title: 'CA Rashmi Kathpal — Chartered Accountant, US CPA & CPA Australia | Portfolio & Advisory',
@@ -357,6 +356,9 @@ export default function HomePage() {
                 <span>View all courses</span>
                 <ArrowRight size={15} aria-hidden="true" />
               </Link>
+              <Link href="/courses/#students" className="btn btn-outline">
+                <span>Our students</span>
+              </Link>
               <Link href="/results/" className="btn btn-outline">
                 <span>Results &amp; reviews</span>
               </Link>
@@ -382,9 +384,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* Compact Students Showcase inside The Academy Corner */}
-      <StudentsSection surface="tint" />
 
       {/* 9. Executive & Academy FAQs */}
       <section className="section section-paper" id="faq">

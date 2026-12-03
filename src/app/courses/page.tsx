@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { CoursesHubClient } from '@/components/CoursesHubClient';
+import { StudentsSection } from '@/components/StudentsSection';
 import { siteConfig } from '@/data/siteConfig';
 
 export const metadata: Metadata = {
@@ -80,6 +81,8 @@ export default function CoursesPage() {
           </p>
         </div>
       </section>
+
+      <StudentsSection surface="tint" />
     </>
   );
 }
