@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ArrowRight, Award, BookOpen, CheckCircle2, MapPin, ShieldCheck } from 'lucide-react';
 import { credentialsTimeline, teachingMethodPillars } from '@/data/socialProof';
 import { assetPath, siteConfig } from '@/data/siteConfig';
+import { TeamSection } from '@/components/TeamSection';
 
 export const metadata: Metadata = {
   title: 'About CA Rashmi Kathpal — CA, US CPA & CPA Australia Educator in Jalandhar',
@@ -115,6 +116,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <TeamSection surface="paper" />
 
       <section className="section section-tint">
         <div className="container">

@@ -30,6 +30,7 @@ import { FaqAccordion } from '@/components/FaqAccordion';
 import { FinalCtaButtons, HeroButtons, TestimonialsShowcase } from '@/components/HomeClientSections';
 import { JsonLd, getFaqSchema } from '@/components/JsonLd';
 import { LeadMagnetSection } from '@/components/LeadMagnetSection';
+import { TeamSection } from '@/components/TeamSection';
 
 export const metadata: Metadata = {
   title: 'CA Rashmi Kathpal — CA Coaching in Jalandhar, Class 11–12 & Global Finance',
@@ -235,6 +236,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Section 5b: Practice & Academic Team */}
+      <TeamSection surface="paper" />
 
       {/* Section 6: The Method */}
       <section className="section section-tint" id="teaching-method">

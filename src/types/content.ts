@@ -83,3 +83,16 @@ export interface FAQItem {
   question: string;
   answer: string;
 }
+
+export interface TeamMember {
+  id: string;
+  name: string;
+  role: string;
+  qualification: string;
+  experience: string;
+  specialization: string;
+  photoPath: string;
+  photoAlt: string;
+  software?: string[];
+  confirmNote?: string;
+}
