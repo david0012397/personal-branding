@@ -31,7 +31,7 @@ export default function AboutPage() {
                 I am CA Rashmi Kathpal—Chartered Accountant, US CPA, CPA Australia, practitioner, and founder of Rashmi Kathpal Commerce Institute in Krishna Nagar, Jalandhar.
               </p>
               <p style={{ color: 'var(--color-ink-muted)' }}>
-                Students and parents across Jalandhar know me as the “Accounts Expert” <span className="confirm-tag">[CONFIRM BRAND STORY DETAILS WITH RASHMI]</span>. Since 2013 <span className="confirm-tag">[CONFIRM]</span>, I have taught alongside real client practice because accounting is not a list of dead rules—it is the language real businesses run on.
+                Known as the “Accounts Expert”, I have practised and mentored since 2013 because accounting is not a list of dead rules—it is the language real businesses run on.
               </p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
                 <Link href="/courses/" className="btn btn-primary">
@@ -104,9 +104,6 @@ export default function AboutPage() {
                       gap: '0.25rem',
                     }}
                   >
-                    <span style={{ fontSize: '0.8125rem', fontWeight: 700, color: 'var(--color-gold-deep)' }}>
-                      {item.year}
-                    </span>
                     <strong style={{ color: 'var(--color-navy)' }}>{item.title}</strong>
                     <span style={{ fontSize: '0.875rem', color: 'var(--color-ink-muted)' }}>{item.detail}</span>
                   </li>

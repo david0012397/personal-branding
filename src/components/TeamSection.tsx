@@ -97,20 +97,21 @@ export function TeamSection({ surface = 'paper' }: { surface?: 'paper' | 'surfac
         </div>
 
         <div className="card card-tint" style={{ marginTop: '2rem' }}>
-          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '1rem' }}>
-            <div style={{ display: 'grid', gap: '0.25rem' }}>
-              <strong style={{ color: 'var(--color-navy)', fontSize: '1.0625rem' }}>
-                Domestic &amp; International Accounting Software Stack
-              </strong>
-              <span style={{ fontSize: '0.9375rem', color: 'var(--color-ink-muted)' }}>
-                Practical team proficiency across Indian GST/ERP suites and Canadian/global bookkeeping tools.
-              </span>
-            </div>
-            <div className="software-chips">
+          <div style={{ display: 'grid', gap: '1.125rem' }}>
+            <strong style={{ color: 'var(--color-navy)', fontSize: '1.0625rem' }}>
+              Accounting Software &amp; Platforms
+            </strong>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.875rem', alignItems: 'center' }}>
               {teamSoftwareStack.map((tool) => (
-                <span key={tool} className="software-chip software-chip-strong">
-                  {tool}
-                </span>
+                <img
+                  key={tool.name}
+                  src={assetPath(tool.logoPath)}
+                  alt={tool.alt}
+                  width={156}
+                  height={56}
+                  loading="lazy"
+                  style={{ height: '52px', width: 'auto', borderRadius: '10px', boxShadow: 'var(--shadow-xs)' }}
+                />
               ))}
             </div>
           </div>

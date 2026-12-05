@@ -1,6 +1,12 @@
 import type { TeamMember } from '@/types/content';
 
-export const teamSoftwareStack = ['Catpro', 'Tally', 'QuickBooks', 'Marg', 'Busy'] as const;
+export const teamSoftwareStack = [
+  { name: 'Catpro', logoPath: '/images/software/catpro.svg', alt: 'Catpro accounting software' },
+  { name: 'Tally', logoPath: '/images/software/tally.svg', alt: 'Tally accounting software' },
+  { name: 'QuickBooks', logoPath: '/images/software/quickbooks.svg', alt: 'QuickBooks accounting software' },
+  { name: 'Marg', logoPath: '/images/software/marg.svg', alt: 'Marg ERP accounting software' },
+  { name: 'Busy', logoPath: '/images/software/busy.svg', alt: 'Busy accounting software' },
+] as const;
 
 /**
  * Team profiles supplied for CA Rashmi Kathpal's practice & institute.

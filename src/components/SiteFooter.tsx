@@ -41,8 +41,7 @@ export function SiteFooter() {
             </div>
 
             <p style={{ fontSize: '0.9375rem', color: 'var(--color-on-navy-muted)' }}>
-              Chartered Accountant, US CPA &amp; CPA Australia. Teaching CA Foundation, CA Intermediate, and CBSE Class 11–12 Accountancy, Economics &amp; Business Studies from Jalandhar since 2013{' '}
-              <span className="confirm-tag">[CONFIRM]</span>.
+              Chartered Accountant, US CPA &amp; CPA Australia. Leading an international &amp; domestic accounting practice alongside part-time CA &amp; Commerce mentorship since 2013.
             </p>
 
             <div style={{ display: 'grid', gap: '0.5rem', fontSize: '0.875rem', color: 'var(--color-on-navy-muted)' }}>

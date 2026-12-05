@@ -48,7 +48,7 @@ const authorityMetrics = [
   },
   {
     value: 'Since 2013',
-    label: 'Active accounting practice & leadership [CONFIRM START YEAR WITH RASHMI]',
+    label: 'Active accounting practice & leadership',
   },
   {
     value: '3–15 Years Team Depth',
@@ -144,7 +144,7 @@ export default function HomePage() {
             </picture>
             <div className="hero-portrait-caption">
               <span>CA Rashmi Kathpal · Founder &amp; Principal</span>
-              <span>Practice since 2013 <span className="confirm-tag">[CONFIRM]</span></span>
+              <span>Practice since 2013</span>
             </div>
           </div>
         </div>
@@ -206,7 +206,7 @@ export default function HomePage() {
                 Clearing Chartered Accountancy (ICAI), US CPA, and CPA Australia required mastering Indian Accounting Standards (Ind AS/AS), US GAAP, and IFRS/AASB across real financial reporting, taxation, and corporate compliance.
               </p>
               <p style={{ color: 'var(--color-ink-muted)' }}>
-                Since 2013 <span className="confirm-tag">[CONFIRM START YEAR]</span>, I have built a seasoned practice in Jalandhar supported by senior accounting and legal-commerce professionals handling both Indian compliance and international client engagements—including Canadian firms.
+                Since 2013, I have built a seasoned practice in Jalandhar supported by senior accounting and legal-commerce professionals handling both Indian compliance and international client engagements—including Canadian firms.
               </p>
 
               <div className="card card-tint">
@@ -240,9 +240,6 @@ export default function HomePage() {
                       gap: '0.25rem',
                     }}
                   >
-                    <div style={{ fontSize: '0.8125rem', fontWeight: 700, color: 'var(--color-gold-deep)' }}>
-                      {step.year}
-                    </div>
                     <div style={{ fontWeight: 700, color: 'var(--color-navy)' }}>{step.title}</div>
                     <p style={{ fontSize: '0.875rem', color: 'var(--color-ink-muted)' }}>{step.detail}</p>
                   </li>

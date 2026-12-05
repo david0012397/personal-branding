@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="56" viewBox="0 0 156 56" role="img" aria-label="Tally">
+  <rect width="156" height="56" rx="10" fill="#ffffff" stroke="#d5dfec" stroke-width="1.5"/>
+  <rect x="12" y="13" width="30" height="30" rx="7" fill="#0d4c92"/>
+  <path d="M19 21h16v4h-6v11h-4V25h-6v-4z" fill="#ffffff"/>
+  <circle cx="37" cy="34" r="3" fill="#e11d48"/>
+  <text x="52" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#0d4c92">Tally</text>
+</svg>

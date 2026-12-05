@@ -5,7 +5,7 @@ export const trustMetrics = [
   {
     value: 'Since 2013',
     label: 'Teaching accountancy & commerce alongside active practice',
-    confirmFlag: '[CONFIRM EXACT START YEAR WITH RASHMI]',
+    confirmFlag: '',
   },
   {
     value: '[CONFIRM COUNT]',
@@ -22,31 +22,26 @@ export const trustMetrics = [
 export const credentialsTimeline = [
   {
     title: 'Chartered Accountant (CA — ICAI)',
-    year: '[CONFIRM YEAR WITH RASHMI]',
     detail:
       'Built deep grounding in Indian Accounting Standards, auditing, corporate laws, and practical client advisory.',
   },
   {
-    title: 'Founded Rashmi Kathpal Commerce Institute',
-    year: '2013 [CONFIRM WITH RASHMI]',
+    title: 'Founded Rashmi Kathpal Commerce Institute (2013)',
     detail:
-      'Started teaching in Krishna Nagar, Jalandhar with a single goal: replace rote rules with genuine conceptual clarity.',
+      'Started practice and teaching in Krishna Nagar, Jalandhar in 2013 with a single goal: replace rote rules with genuine conceptual clarity.',
   },
   {
     title: 'US Certified Public Accountant (US CPA)',
-    year: '[CONFIRM YEAR WITH RASHMI]',
     detail:
-      'Mastered US GAAP, FAR, AUD, and REG—bringing international reporting clarity to both Indian CA students and global aspirants.',
+      'Mastered US GAAP, FAR, AUD, and REG—bringing international reporting clarity to both global businesses and aspiring finance professionals.',
   },
   {
     title: 'CPA Australia',
-    year: '[CONFIRM YEAR WITH RASHMI]',
     detail:
-      'Expanded global perspective across IFRS, AASB, and strategic management accounting across Asia-Pacific and global finance.',
+      'Expanded global perspective across IFRS, AASB, and strategic management accounting across Asia-Pacific and international finance.',
   },
   {
     title: '1-to-1 Chapter Expert Platform (Building Next)',
-    year: 'Waitlist Open',
     detail:
       'Designing a curated marketplace where candidates learn any single tough chapter 1-to-1 in one hour from a verified master of that chapter.',
   },

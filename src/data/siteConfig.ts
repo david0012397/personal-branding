@@ -27,7 +27,7 @@ export const siteConfig = {
   },
   announcement: {
     dateLabel: 'Practice & Advisory',
-    text: 'CA Rashmi Kathpal (CA, US CPA, CPA Australia) · Accepting domestic & international accounting, CPA & advisory engagements [CONFIRM AVAILABILITY]',
+    text: 'CA Rashmi Kathpal (CA, US CPA, CPA Australia) · Accepting domestic & international accounting, CPA & advisory engagements',
     ctaLabel: 'Request consultation',
     ctaHref: '/contact/#business-enquiry',
   },
