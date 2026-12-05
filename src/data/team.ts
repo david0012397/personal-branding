@@ -23,7 +23,6 @@ export const teamMembers: TeamMember[] = [
     specialization: 'Indian & Foreign Accounting',
     photoPath: '/images/team/member-1.webp',
     photoAlt: 'Jaspreet Kaur — Accounting Specialist at Rashmi Kathpal team',
-    confirmNote: '[CONFIRM PHOTO MATCH]',
   },
   {
     id: 'ratika',
@@ -54,7 +53,6 @@ export const teamMembers: TeamMember[] = [
     specialization: 'Senior Accounting Practice',
     photoPath: '/images/team/member-6.webp',
     photoAlt: 'Vandna Rani — Senior Accounting Associate at Rashmi Kathpal team',
-    confirmNote: '[CONFIRM PHOTO MATCH]',
   },
   {
     id: 'sapna-rani',
@@ -65,7 +63,6 @@ export const teamMembers: TeamMember[] = [
     specialization: 'Domestic & Canadian Accounting',
     photoPath: '/images/team/member-7.webp',
     photoAlt: 'Sapna Rani — Accounting Associate with Canadian firm experience',
-    confirmNote: '[CONFIRM PHOTO MATCH]',
   },
   {
     id: 'accounts-manager-canadian',
