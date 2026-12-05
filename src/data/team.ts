@@ -28,13 +28,12 @@ export const teamMembers: TeamMember[] = [
   {
     id: 'ratika',
     name: 'Ratika',
-    role: 'Senior Accounting Specialist',
+    role: 'Manager — Accounting & Client Operations',
     qualification: 'M.Com, LL.B',
     experience: '7 Years in Accounting',
     specialization: 'Indian & Foreign Accounting',
     photoPath: '/images/team/member-2.webp',
-    photoAlt: 'Ratika — Senior Accounting Specialist at Rashmi Kathpal team',
-    confirmNote: '[CONFIRM PHOTO MATCH]',
+    photoAlt: 'Ratika — Manager at Rashmi Kathpal team',
   },
   {
     id: 'seema',
@@ -43,9 +42,8 @@ export const teamMembers: TeamMember[] = [
     qualification: 'B.Com, LL.B',
     experience: '6 Years in Accounting',
     specialization: 'Indian & Foreign Accounting',
-    photoPath: '/images/team/member-3.webp',
+    photoPath: '/images/team/member-4.webp',
     photoAlt: 'Seema — Accounting Specialist at Rashmi Kathpal team',
-    confirmNote: '[CONFIRM PHOTO MATCH]',
   },
   {
     id: 'vandna-rani',
@@ -71,15 +69,14 @@ export const teamMembers: TeamMember[] = [
   },
   {
     id: 'accounts-manager-canadian',
-    name: 'Accounts Manager [CONFIRM NAME]',
+    name: 'Akarshit',
     role: 'Accounts Manager — Canadian Firm',
     qualification: 'Graduation',
     experience: '3 Years as Accounts Manager (Canadian Firm)',
     specialization: 'International Bookkeeping & Accounting Systems',
     photoPath: '/images/team/member-8.webp',
-    photoAlt: 'Accounts Manager with Canadian firm experience at Rashmi Kathpal team',
+    photoAlt: 'Akarshit — Accounts Manager with Canadian firm experience at Rashmi Kathpal team',
     software: ['Catpro', 'Tally', 'QuickBooks', 'Marg', 'Busy'],
-    confirmNote: '[CONFIRM NAME & PHOTO MATCH]',
   },
 ];
 
