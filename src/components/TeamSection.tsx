@@ -2,6 +2,7 @@ import React from 'react';
 import { Briefcase, Globe2, GraduationCap, MonitorCheck, Users } from 'lucide-react';
 import { teamMembers, teamSoftwareStack } from '@/data/team';
 import { assetPath } from '@/data/siteConfig';
+import { MarqueeLoop } from '@/components/MarqueeLoop';
 
 export function TeamSection({ surface = 'paper' }: { surface?: 'paper' | 'surface' | 'tint' }) {
   const sectionClass =
@@ -25,22 +26,24 @@ export function TeamSection({ surface = 'paper' }: { surface?: 'paper' | 'surfac
           </p>
         </div>
 
-        <div className="grid-3">
+        <MarqueeLoop label="Practice & Academic Team Loop" durationSeconds={44}>
           {teamMembers.map((member) => (
             <article key={member.id} className="card team-card">
-              <div className="team-photo-frame">
-                <img
-                  src={assetPath(member.photoPath)}
-                  alt={member.photoAlt}
-                  width={480}
-                  height={540}
-                  loading="lazy"
-                  className="team-photo-img"
-                />
+              <div className="team-photo-ring">
+                <div className="team-photo-frame">
+                  <img
+                    src={assetPath(member.photoPath)}
+                    alt={member.photoAlt}
+                    width={300}
+                    height={300}
+                    loading="eager"
+                    className="team-photo-img"
+                  />
+                </div>
               </div>
 
               <div className="team-card-body">
-                <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '0.4rem' }}>
+                <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: '0.4rem' }}>
                   <span className="badge badge-teal">
                     <Globe2 size={13} aria-hidden="true" />
                     <span>{member.specialization}</span>
@@ -77,8 +80,8 @@ export function TeamSection({ surface = 'paper' }: { surface?: 'paper' | 'surfac
                 </dl>
 
                 {member.software && member.software.length > 0 && (
-                  <div style={{ marginTop: 'auto', paddingTop: '0.75rem', borderTop: '1px solid var(--color-border)' }}>
-                    <div style={{ fontSize: '0.8125rem', fontWeight: 700, color: 'var(--color-navy)', marginBottom: '0.45rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+                  <div style={{ marginTop: 'auto', width: '100%', paddingTop: '0.75rem', borderTop: '1px solid var(--color-border)' }}>
+                    <div style={{ fontSize: '0.8125rem', fontWeight: 700, color: 'var(--color-navy)', marginBottom: '0.45rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.35rem' }}>
                       <MonitorCheck size={15} aria-hidden="true" style={{ color: 'var(--color-teal-accessible)' }} />
                       <span>Software Expertise</span>
                     </div>
@@ -94,7 +97,7 @@ export function TeamSection({ surface = 'paper' }: { surface?: 'paper' | 'surfac
               </div>
             </article>
           ))}
-        </div>
+        </MarqueeLoop>
 
         <div className="card card-tint" style={{ marginTop: '2rem' }}>
           <div style={{ display: 'grid', gap: '1.125rem' }}>

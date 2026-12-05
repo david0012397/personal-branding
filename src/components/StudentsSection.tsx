@@ -2,6 +2,7 @@ import React from 'react';
 import { GraduationCap } from 'lucide-react';
 import { studentsList } from '@/data/students';
 import { assetPath, siteConfig } from '@/data/siteConfig';
+import { MarqueeLoop } from '@/components/MarqueeLoop';
 
 export function StudentsSection({ surface = 'surface' }: { surface?: 'paper' | 'surface' | 'tint' }) {
   const sectionClass =
@@ -25,18 +26,20 @@ export function StudentsSection({ surface = 'surface' }: { surface?: 'paper' | '
           </p>
         </div>
 
-        <div className="students-grid">
+        <MarqueeLoop label="Students Mentored Loop" durationSeconds={54}>
           {studentsList.map((student) => (
             <figure key={student.id} className="card student-card">
-              <div className="student-photo-frame">
-                <img
-                  src={assetPath(student.photoPath)}
-                  alt={student.photoAlt}
-                  width={400}
-                  height={440}
-                  loading="lazy"
-                  className="student-photo-img"
-                />
+              <div className="student-photo-ring">
+                <div className="student-photo-frame">
+                  <img
+                    src={assetPath(student.photoPath)}
+                    alt={student.photoAlt}
+                    width={272}
+                    height={272}
+                    loading="eager"
+                    className="student-photo-img"
+                  />
+                </div>
               </div>
               <figcaption className="student-card-caption">
                 <div className="student-name">{student.name}</div>
@@ -44,7 +47,7 @@ export function StudentsSection({ surface = 'surface' }: { surface?: 'paper' | '
               </figcaption>
             </figure>
           ))}
-        </div>
+        </MarqueeLoop>
 
         <p style={{ marginTop: '1.25rem', fontSize: '0.875rem', color: 'var(--color-ink-muted)' }}>
           {siteConfig.compliance.resultsDisclaimer} Student photos are displayed with consent confirmation tracked per record.
