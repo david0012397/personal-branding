@@ -28,6 +28,7 @@ import { FaqAccordion } from '@/components/FaqAccordion';
 import { FinalCtaButtons, HeroButtons } from '@/components/HomeClientSections';
 import { JsonLd, getFaqSchema } from '@/components/JsonLd';
 import { MomentsOfRecognitionSection } from '@/components/MomentsOfRecognitionSection';
+import { OurEthicsSection } from '@/components/OurEthicsSection';
 import { TeamSection } from '@/components/TeamSection';
 
 export const metadata: Metadata = {
@@ -258,8 +259,11 @@ export default function HomePage() {
       {/* 5. Team Achievements & Software Stack */}
       <TeamSection surface="tint" />
 
+      {/* 5b. Our Ethics & How Rashmi's Team Works */}
+      <OurEthicsSection surface="paper" />
+
       {/* 6. Business & CA/CPA Work Enquiry Form (Core Portfolio Conversion) */}
-      <section className="section section-paper" id="business-enquiry">
+      <section className="section section-surface" id="business-enquiry">
         <div className="container">
           <div className="grid-2" style={{ alignItems: 'start' }}>
             <div style={{ display: 'grid', gap: '1.25rem' }}>
