@@ -23,9 +23,11 @@ import { generalFaqs } from '@/data/faqs';
 import { assetPath, siteConfig } from '@/data/siteConfig';
 import { credentialsTimeline } from '@/data/socialProof';
 import { BusinessEnquiryForm } from '@/components/BusinessEnquiryForm';
+import { BlogsSection } from '@/components/BlogsSection';
 import { FaqAccordion } from '@/components/FaqAccordion';
 import { FinalCtaButtons, HeroButtons } from '@/components/HomeClientSections';
 import { JsonLd, getFaqSchema } from '@/components/JsonLd';
+import { MomentsOfRecognitionSection } from '@/components/MomentsOfRecognitionSection';
 import { TeamSection } from '@/components/TeamSection';
 
 export const metadata: Metadata = {
@@ -250,6 +252,9 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 4b. Moments of Recognition & Achievements */}
+      <MomentsOfRecognitionSection surface="paper" />
+
       {/* 5. Team Achievements & Software Stack */}
       <TeamSection surface="tint" />
 
@@ -333,6 +338,9 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 7b. Blogs: Facts & Myths, Bookkeeping Stories & Banking Insights */}
+      <BlogsSection surface="paper" />
+
       {/* 8. 10% Compact Section: The Academy Corner (Part-Time Local Coaching & Students) */}
       <section className="section section-surface" id="academy-corner">
         <div className="container" style={{ display: 'grid', gap: '2rem' }}>
@@ -382,12 +390,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 9. Executive & Academy FAQs */}
+      {/* 9. CA, CPA & Academy Q&A */}
       <section className="section section-paper" id="faq">
         <div className="container-narrow">
           <div className="section-header">
-            <span className="section-kicker">Frequently Asked Questions</span>
-            <h2 id="home-faq-heading">Questions from businesses &amp; learners</h2>
+            <span className="section-kicker">CA &amp; CPA Q&amp;A</span>
+            <h2 id="home-faq-heading">Common questions for CA, CPA &amp; advisory clients</h2>
           </div>
           <FaqAccordion items={generalFaqs} labelId="home-faq-heading" />
         </div>

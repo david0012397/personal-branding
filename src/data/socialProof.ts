@@ -302,4 +302,93 @@ export const articles: ArticleItem[] = [
     complianceNote:
       'Independent educational perspective only; always verify live credit evaluations and licensing requirements with AICPA, NASBA, respective US State Boards, or CPA Australia.',
   },
+  {
+    slug: 'accounting-myths-vs-facts-for-growing-businesses',
+    title: 'Myths vs. Facts: Do Businesses Only Need a CA or CPA at Tax Time?',
+    category: 'Facts & Myths',
+    readTime: '4 min read',
+    publishedLabel: 'Advisory Insights',
+    excerpt:
+      'Waiting until year-end to call your CA or CPA is one of the costliest habits in business. Here are five common accounting myths—and the financial facts behind them.',
+    seoTitle: 'Accounting Myths vs Facts for Businesses | CA Rashmi Kathpal',
+    seoDescription:
+      'Debunking common myths about bookkeeping, tax filing, cash flow, and working with a Chartered Accountant or CPA year-round.',
+    sections: [
+      {
+        heading: 'Myth 1: Bookkeeping and accounting are the same thing',
+        paragraphs: [
+          'Fact: Bookkeeping records daily transactions accurately—invoices, bank feeds, payroll, and vendor bills. Accounting interprets those numbers to guide tax strategy, working-capital decisions, and statutory compliance.',
+          'Without clean monthly bookkeeping in tools like QuickBooks, Tally, Catpro, Clio, or uLaw, even the sharpest year-end audit turns into expensive cleanup work.',
+        ],
+      },
+      {
+        heading: 'Myth 2: Profit on the P&L means cash is safe in the bank',
+        paragraphs: [
+          'Fact: Profitable businesses still run out of cash when receivables stretch, inventory sits unsold, or GST/TDS and advance tax outflows are not forecast.',
+          'Regular bank reconciliations and cash-flow reviews turn your ledger from a rearview mirror into an early-warning dashboard.',
+        ],
+        bullets: [
+          'Myth: Software replaces a CA/CPA — Fact: Software automates entry; judgment prevents compliance penalties.',
+          'Myth: Small firms never face audits or notices — Fact: Automated GST, TDS, and banking cross-checks flag mismatches at every turnover level.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'story-of-double-entry-bookkeeping-from-1494-to-cloud',
+    title: 'The 500-Year Story of Bookkeeping: How Venetian Merchants Shaped Modern Banking',
+    category: 'Bookkeeping Story',
+    readTime: '5 min read',
+    publishedLabel: 'Finance History',
+    excerpt:
+      'From Luca Pacioli’s 1494 Venice treatise to modern cloud ledgers and international banking, every balance sheet still rests on one timeless principle.',
+    seoTitle: 'The Story of Double-Entry Bookkeeping | CA Rashmi Kathpal',
+    seoDescription:
+      'How Luca Pacioli’s 1494 double-entry bookkeeping system shaped modern banks, audits, and cloud accounting platforms.',
+    sections: [
+      {
+        heading: 'A friar, a printing press, and the birth of debits and credits',
+        paragraphs: [
+          'In 1494, Franciscan friar and mathematician Luca Pacioli published a treatise in Venice documenting how Renaissance merchants tracked ships, spices, credit, and partnerships.',
+          'His rule was deceptively simple: every financial event has two equal and opposite sides—a debit and a credit. If one side is missing or miscoded, the trial balance immediately refuses to agree.',
+        ],
+      },
+      {
+        heading: 'Why banks and global ERPs still run on Pacioli’s logic',
+        paragraphs: [
+          'When you deposit money into a bank, it feels like your asset—yet on the bank’s balance sheet, your deposit is recorded as a liability because the bank owes that money back to you on demand.',
+          'Every modern platform—whether QuickBooks, Tally, Catpro, Clio, LEAP, or uLaw—simply automates that 500-year-old equilibrium at high speed.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'interesting-facts-about-banks-audits-and-cross-border-books',
+    title: '5 Surprising Facts About Banks, Statutory Audits & Cross-Border Accounting',
+    category: 'Banking & Finance Facts',
+    readTime: '4 min read',
+    publishedLabel: 'Finance Facts',
+    excerpt:
+      'Why your bank statement calls deposits "credits," how Nostro/Vostro accounts move money across borders, and why audits verify more than arithmetic.',
+    seoTitle: 'Surprising Facts About Banks & Audits | CA Rashmi Kathpal',
+    seoDescription:
+      'Five interesting facts about how banks record deposits, Nostro/Vostro accounts, bank reconciliations, and cross-border GAAP/IFRS differences.',
+    sections: [
+      {
+        heading: 'Why your bank statement is the mirror image of your books',
+        paragraphs: [
+          '1. Bank statements show your deposits as Credits because from the bank’s perspective, your balance is money the bank owes you.',
+          '2. Banks run on fractional-reserve and liquidity-coverage rules—meaning statutory and concurrent audits examine loan classification, NPA provisioning, and KYC trails, not just cash counts.',
+        ],
+      },
+      {
+        heading: 'How cross-border money and standards actually work',
+        paragraphs: [
+          '3. International wire transfers rely on Nostro ("our money with you") and Vostro ("your money with us") correspondent accounts maintained between partner banks in different currencies.',
+          '4. Inventory valuation rules differ globally: US GAAP permits LIFO in certain cases, whereas IFRS and Ind AS prohibit LIFO—one reason multinational groups rely on dual-trained CA and CPA advisors.',
+          '5. A timely Bank Reconciliation Statement (BRS) remains the fastest way to catch duplicate charges, unrecorded fees, and timing differences before closing the month.',
+        ],
+      },
+    ],
+  },
 ];

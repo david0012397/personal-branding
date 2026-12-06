@@ -79,9 +79,19 @@ export interface ArticleItem {
 
 export interface FAQItem {
   id: string;
-  category: 'CA & Commerce' | 'Batches & Fees' | 'Global Platform';
+  category: 'CA & CPA Advisory' | 'CA & Commerce' | 'Batches & Fees' | 'Global Platform';
   question: string;
   answer: string;
+}
+
+export interface RecognitionItem {
+  id: string;
+  title: string;
+  category: string;
+  subtitle: string;
+  description: string;
+  imagePath: string;
+  imageAlt: string;
 }
 
 export interface TeamMember {

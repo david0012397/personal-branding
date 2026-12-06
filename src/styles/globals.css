@@ -1433,3 +1433,44 @@ textarea.field-control {
   font-size: 0.8125rem;
   color: var(--color-ink-muted);
 }
+
+/* Moments of Recognition Gallery */
+.recognition-card {
+  padding: 0;
+  overflow: hidden;
+  gap: 0;
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .recognition-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--color-gold);
+  }
+}
+
+.recognition-photo-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: var(--color-surface-tint);
+  border-bottom: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.recognition-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.recognition-card-body {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.55rem;
+  flex: 1;
+}
