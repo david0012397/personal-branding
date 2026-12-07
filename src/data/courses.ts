@@ -1,4 +1,4 @@
-import type { CourseItem } from '@/types/content';
+﻿import type { CourseItem } from '@/types/content';
 
 export const courses: CourseItem[] = [
   {
@@ -7,12 +7,12 @@ export const courses: CourseItem[] = [
     shortTitle: 'CA Foundation',
     category: 'CA',
     audience: 'Class 12 appearing/passed students and commerce beginners targeting ICAI Foundation.',
-    mode: 'Offline (Krishna Nagar, Jalandhar) & Live Online [CONFIRM MODE WITH RASHMI]',
-    batchStatus: 'Upcoming batch enrolling [CONFIRM STATUS & DATE WITH RASHMI]',
-    batchDates: 'Next batch start date: [CONFIRM WITH RASHMI]',
-    fees: 'Full course & paper-wise fee structure: [CONFIRM WITH RASHMI]',
-    duration: '4 to 5 months including weekly test series [CONFIRM WITH RASHMI]',
-    faculty: 'CA Rashmi Kathpal (Accounts) & subject faculty [CONFIRM TEAM NAMES WITH RASHMI]',
+    mode: 'Offline (Krishna Nagar, Jalandhar) & Live Online',
+    batchStatus: 'Upcoming batch enrolling',
+    batchDates: 'Next batch start date: Available on enquiry',
+    fees: 'Full course & paper-wise fee structure: Available on enquiry',
+    duration: '4 to 5 months including weekly test series',
+    faculty: 'CA Rashmi Kathpal (Accounts) & subject faculty',
     summary:
       'Build rock-solid accounting fundamentals from Day 1—journal logic, adjustments, company accounts, and exam writing discipline under the ICAI New Scheme.',
     outcomes: [
@@ -21,7 +21,7 @@ export const courses: CourseItem[] = [
       'Complete syllabus well ahead of exam month with cumulative revision tests and doubt-clearing clinics.',
     ],
     syllabusTitle: 'ICAI New Scheme — CA Foundation (4 Papers)',
-    syllabusVerificationNote: '[VERIFY ON ICAI SITE]',
+    syllabusVerificationNote: 'Verify latest notifications directly on icai.org before registering.',
     syllabusUnits: [
       {
         code: 'Paper 1',
@@ -61,7 +61,7 @@ export const courses: CourseItem[] = [
       {
         question: 'Is this batch aligned to the current 4-paper ICAI New Scheme?',
         answer:
-          'Yes. All notes, mock papers, and classroom modules follow the 4-paper structure including Quantitative Aptitude [VERIFY ON ICAI SITE].',
+          'Yes. All notes, mock papers, and classroom modules follow the 4-paper structure including Quantitative Aptitude.',
       },
       {
         question: 'Can I attend a free demo class before enrolling?',
@@ -79,12 +79,12 @@ export const courses: CourseItem[] = [
     shortTitle: 'CA Intermediate',
     category: 'CA',
     audience: 'CA Foundation qualifiers and Direct Entry graduates preparing for Group I, Group II, or both.',
-    mode: 'Offline (Jalandhar) & Live Online [CONFIRM MODE WITH RASHMI]',
-    batchStatus: 'New Group I & Group II schedule [CONFIRM WITH RASHMI]',
-    batchDates: 'Upcoming batch start date: [CONFIRM WITH RASHMI]',
-    fees: 'Group-wise & paper-wise fee details: [CONFIRM WITH RASHMI]',
-    duration: '6 to 8 months depending on single or both groups [CONFIRM WITH RASHMI]',
-    faculty: 'CA Rashmi Kathpal (Advanced Accounting / FM) & specialist faculty [CONFIRM PAPERS TAUGHT WITH RASHMI]',
+    mode: 'Offline (Jalandhar) & Live Online',
+    batchStatus: 'New Group I & Group II schedule',
+    batchDates: 'Upcoming batch start date: Available on enquiry',
+    fees: 'Group-wise & paper-wise fee details: Available on enquiry',
+    duration: '6 to 8 months depending on single or both groups',
+    faculty: 'CA Rashmi Kathpal (Advanced Accounting / FM) & specialist faculty',
     summary:
       'Step-by-step mastery of Advanced Accounting Standards, financial reporting logic, and exam-tempo problem solving across the 6-paper ICAI Intermediate scheme.',
     outcomes: [
@@ -93,7 +93,7 @@ export const courses: CourseItem[] = [
       'Dedicated doubt clinics for repeat-attempt and Direct Entry students bridging gaps cleanly.',
     ],
     syllabusTitle: 'ICAI New Scheme — CA Intermediate (6 Papers in 2 Groups)',
-    syllabusVerificationNote: '[VERIFY ON ICAI SITE]',
+    syllabusVerificationNote: 'Verify latest notifications directly on icai.org before registering.',
     syllabusUnits: [
       {
         code: 'Group I · Paper 1',
@@ -141,12 +141,12 @@ export const courses: CourseItem[] = [
       {
         question: 'Which CA Intermediate papers does CA Rashmi Kathpal personally teach?',
         answer:
-          'Rashmi personally leads Accounting / Advanced Accounting and Financial Management modules [CONFIRM EXACT PAPER ALLOCATION WITH RASHMI].',
+          'Rashmi personally leads Accounting / Advanced Accounting and Financial Management modules.',
       },
       {
         question: 'Can Direct Entry students join without taking CA Foundation?',
         answer:
-          'Yes, eligible commerce and non-commerce graduates entering via ICAI Direct Entry are welcome; we conduct a foundational accounting refresher before diving into Advanced Accounting Standards [VERIFY ELIGIBILITY ON ICAI SITE].',
+          'Yes, eligible commerce and non-commerce graduates entering via ICAI Direct Entry are welcome; we conduct a foundational accounting refresher before diving into Advanced Accounting Standards.',
       },
       {
         question: 'How are weekly tests evaluated?',
@@ -164,11 +164,11 @@ export const courses: CourseItem[] = [
     shortTitle: 'CA Final',
     category: 'CA',
     audience: 'CA Intermediate cleared articleship students planning Group I, Group II, and Paper 6 IBS.',
-    mode: 'Advisory / Concept Clinics [CONFIRM BATCH VS 1-ON-1 AVAILABILITY WITH RASHMI]',
-    batchStatus: 'Enquire for upcoming batch or 1-to-1 mentoring [CONFIRM WITH RASHMI]',
-    batchDates: 'Schedule on enquiry [CONFIRM WITH RASHMI]',
-    fees: 'Mentoring & paper guidance fees: [CONFIRM WITH RASHMI]',
-    duration: 'Flexible by Group / Paper [CONFIRM WITH RASHMI]',
+    mode: 'Advisory / Concept Clinics',
+    batchStatus: 'Enquire for upcoming batch or 1-to-1 mentoring',
+    batchDates: 'Schedule on enquiry',
+    fees: 'Mentoring & paper guidance fees: Available on enquiry',
+    duration: 'Flexible by Group / Paper',
     faculty: 'CA Rashmi Kathpal (CA, US CPA, CPA Australia)',
     summary:
       'Navigate the 6-paper CA Final New Scheme—including Ind AS Financial Reporting, Advanced Financial Management, and the multidisciplinary open-book Integrated Business Solutions capstone.',
@@ -178,7 +178,7 @@ export const courses: CourseItem[] = [
       'Plan articleship-compatible revision schedules so syllabus finishes cleanly before study leave.',
     ],
     syllabusTitle: 'ICAI New Scheme — CA Final (6 Papers in 2 Groups)',
-    syllabusVerificationNote: '[VERIFY ON ICAI SITE]',
+    syllabusVerificationNote: 'Verify latest notifications directly on icai.org before registering.',
     syllabusUnits: [
       {
         code: 'Group I · Paper 1',
@@ -227,7 +227,7 @@ export const courses: CourseItem[] = [
       {
         question: 'Do you run full regular classroom batches for CA Final?',
         answer:
-          'Please confirm current CA Final batch vs chapter-focused advisory availability directly via WhatsApp or the enquiry form [CONFIRM WITH RASHMI].',
+          'Please confirm current CA Final batch vs chapter-focused advisory availability directly via WhatsApp or the enquiry form.',
       },
       {
         question: 'How does your US CPA & CPA Australia background help CA Final students?',
@@ -245,10 +245,10 @@ export const courses: CourseItem[] = [
     shortTitle: 'Class 11 CBSE',
     category: 'CBSE Class 11–12',
     audience: 'Class 11 students starting Commerce who want strong basics for Class 12 Boards and CA.',
-    mode: 'Offline (Krishna Nagar, Jalandhar) & Live Online [CONFIRM WITH RASHMI]',
-    batchStatus: 'Academic session 2026–27 batches [CONFIRM WITH RASHMI]',
-    batchDates: 'April / Summer / Regular batch timings: [CONFIRM WITH RASHMI]',
-    fees: 'Subject-wise & combo package fees: [CONFIRM WITH RASHMI]',
+    mode: 'Offline (Krishna Nagar, Jalandhar) & Live Online',
+    batchStatus: 'Academic session 2026–27 batches',
+    batchDates: 'April / Summer / Regular batch timings: Available on enquiry',
+    fees: 'Subject-wise & combo package fees: Available on enquiry',
     duration: 'Full Academic Year (with monthly unit tests & project guidance)',
     faculty: 'CA Rashmi Kathpal — Accountancy, Economics & Business Studies',
     summary:
@@ -287,7 +287,7 @@ export const courses: CourseItem[] = [
       {
         question: 'Can a student opt only for Accountancy or all three subjects?',
         answer:
-          'Yes, students can join for Accountancy individually or the complete Accountancy + Economics + Business Studies commerce suite [CONFIRM TIMINGS WITH RASHMI].',
+          'Yes, students can join for Accountancy individually or the complete Accountancy + Economics + Business Studies commerce suite.',
       },
       {
         question: 'Are parents updated about attendance and test scores?',
@@ -305,10 +305,10 @@ export const courses: CourseItem[] = [
     shortTitle: 'Class 12 CBSE',
     category: 'CBSE Class 11–12',
     audience: 'CBSE Class 12 Commerce students aiming for high board scores and CUET / CA Foundation readiness.',
-    mode: 'Offline (Krishna Nagar, Jalandhar) & Live Online [CONFIRM WITH RASHMI]',
-    batchStatus: '2026–27 Board & Pre-Board batches [CONFIRM WITH RASHMI]',
-    batchDates: 'Morning & evening slots: [CONFIRM WITH RASHMI]',
-    fees: 'Subject-wise & full commerce package fees: [CONFIRM WITH RASHMI]',
+    mode: 'Offline (Krishna Nagar, Jalandhar) & Live Online',
+    batchStatus: '2026–27 Board & Pre-Board batches',
+    batchDates: 'Morning & evening slots: Available on enquiry',
+    fees: 'Subject-wise & full commerce package fees: Available on enquiry',
     duration: 'Full Academic Year + 3 rounds of full-syllabus Board mock papers',
     faculty: 'CA Rashmi Kathpal — Accountancy, Economics & Business Studies',
     summary:
@@ -347,7 +347,7 @@ export const courses: CourseItem[] = [
       {
         question: 'When does the Class 12 CBSE syllabus finish in your batches?',
         answer:
-          'Our calendar targets completing the full board syllabus ahead of school pre-boards so students get structured time for full-length sample papers and revision [CONFIRM EXACT TIMELINE WITH RASHMI].',
+          'Our calendar targets completing the full board syllabus ahead of school pre-boards so students get structured time for full-length sample papers and revision.',
       },
       {
         question: 'Do you help with Class 12 Accountancy Project Work & Viva?',
@@ -367,8 +367,8 @@ export const courses: CourseItem[] = [
     audience: 'Commerce graduates, Indian CAs, and finance professionals pursuing US CPA, CPA Australia, CPA Canada, CFA, or US CMA.',
     mode: '1-to-1 Counselling & Upcoming 1-to-1 Chapter Expert Platform',
     batchStatus: 'Waitlist open for 1-to-1 chapter sessions; direct counselling open',
-    batchDates: 'Rolling 1-to-1 & platform launch cohorts [CONFIRM WITH RASHMI]',
-    fees: 'Counselling & per-hour chapter session pricing: [CONFIRM WITH RASHMI]',
+    batchDates: 'Rolling 1-to-1 & platform launch cohorts',
+    fees: 'Counselling & per-hour chapter session pricing: Available on enquiry',
     duration: 'Self-paced by exam section & specific tricky chapters',
     faculty: 'CA Rashmi Kathpal (CA, US CPA, CPA Australia) & vetted chapter specialists',
     summary:

@@ -73,7 +73,7 @@ export default function LearnPage() {
             </span>
             <h2>YouTube Concept Walkthroughs</h2>
             <p className="section-lead">
-              Slots prepared for CA Rashmi Kathpal’s YouTube channel embed links <span className="confirm-tag">[CONFIRM YOUTUBE CHANNEL URL &amp; VIDEO IDS WITH RASHMI]</span>.
+              Concept walkthroughs and exam strategy lessons by CA Rashmi Kathpal.
             </p>
           </div>
 

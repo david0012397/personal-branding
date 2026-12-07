@@ -39,9 +39,12 @@ export default function ContactPage() {
                     <Phone size={18} aria-hidden="true" style={{ color: 'var(--color-brand-blue)', flexShrink: 0, marginTop: '3px' }} />
                     <div>
                       <dt style={{ fontWeight: 700, color: 'var(--color-navy)' }}>Call</dt>
-                      <dd style={{ margin: 0 }}>
+                      <dd style={{ margin: 0, display: 'grid', gap: '0.25rem' }}>
                         <a href={siteConfig.contact.phoneHref} style={{ fontWeight: 700 }}>
-                          {siteConfig.contact.phoneDisplay}
+                          {siteConfig.contact.phoneDisplay} (Primary)
+                        </a>
+                        <a href={siteConfig.contact.secondaryPhoneHref} style={{ fontWeight: 700 }}>
+                          {siteConfig.contact.secondaryPhoneDisplay} (International / Secondary)
                         </a>
                       </dd>
                     </div>
@@ -117,7 +120,7 @@ export default function ContactPage() {
                   style={{ width: '100%', height: '300px', border: 0 }}
                 />
                 <div style={{ padding: '0.75rem 1.25rem', fontSize: '0.8125rem', color: 'var(--color-ink-muted)', backgroundColor: 'var(--color-surface-tint)' }}>
-                  <span className="confirm-tag">[CONFIRM EXACT GOOGLE BUSINESS PIN WITH RASHMI]</span> Showing Krishna Nagar, Jalandhar general area.
+                  Showing Krishna Nagar, Jalandhar, Punjab.
                 </div>
               </div>
             </div>

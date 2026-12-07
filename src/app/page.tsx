@@ -218,8 +218,7 @@ export default function HomePage() {
                   <span>2-Minute Leadership &amp; Practice Intro Video</span>
                 </div>
                 <p style={{ fontSize: '0.9375rem', color: 'var(--color-ink-muted)' }}>
-                  Video slot ready for CA Rashmi Kathpal’s executive introduction covering her credentials and team capabilities.{' '}
-                  <span className="confirm-tag">[SUPPLY INTRO VIDEO / YOUTUBE URL]</span>
+                  Explore CA Rashmi Kathpal’s credentials, ICAI speaking engagements, and the standards behind her advisory and mentoring practice.
                 </p>
                 <div>
                   <Link href="/about/" className="btn btn-outline">
@@ -432,9 +431,13 @@ export default function HomePage() {
                   <Phone size={18} aria-hidden="true" style={{ color: 'var(--color-brand-blue)', flexShrink: 0 }} />
                   <div>
                     <dt className="visually-hidden">Phone</dt>
-                    <dd style={{ margin: 0 }}>
+                    <dd style={{ margin: 0, display: 'flex', flexWrap: 'wrap', gap: '0.35rem 0.75rem', alignItems: 'center' }}>
                       <a href={siteConfig.contact.phoneHref} style={{ fontWeight: 700 }}>
                         {siteConfig.contact.phoneDisplay}
+                      </a>
+                      <span aria-hidden="true" style={{ color: 'var(--color-ink-muted)' }}>·</span>
+                      <a href={siteConfig.contact.secondaryPhoneHref} style={{ fontWeight: 700 }}>
+                        {siteConfig.contact.secondaryPhoneDisplay}
                       </a>
                     </dd>
                   </div>

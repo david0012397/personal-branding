@@ -14,7 +14,7 @@ export default function PrivacyPolicyPage() {
       <div className="container-narrow" style={{ display: 'grid', gap: '1.5rem' }}>
         <h1>Privacy Policy</h1>
         <p style={{ color: 'var(--color-ink-muted)' }}>
-          Last updated: December 2026 <span className="confirm-tag">[CONFIRM LEGAL ENTITY DETAILS WITH RASHMI]</span>
+          Last updated: December 2026
         </p>
 
         <h2>1. Information We Collect</h2>

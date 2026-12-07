@@ -80,7 +80,6 @@ export function TestimonialsShowcase() {
 
             <div style={{ marginTop: 'auto', paddingTop: '0.75rem', borderTop: '1px solid var(--color-border)', display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '0.5rem', fontSize: '0.875rem' }}>
               <strong style={{ color: 'var(--color-navy)' }}>{item.authorLabel}</strong>
-              {!item.confirmed && <span className="confirm-tag">[CONFIRM WITH RASHMI]</span>}
             </div>
           </article>
         ))}

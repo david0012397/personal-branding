@@ -50,7 +50,6 @@ export default function ResultsPage() {
               <article key={slot.id} className="card">
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem' }}>
                   <span className="badge badge-teal">{slot.exam}</span>
-                  <span className="confirm-tag">[CONFIRM WITH RASHMI]</span>
                 </div>
                 <h2 style={{ fontSize: '1.25rem' }}>{slot.studentLabel}</h2>
                 <p style={{ color: 'var(--color-ink)' }}>{slot.highlight}</p>

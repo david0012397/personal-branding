@@ -15,14 +15,15 @@ export const siteConfig = {
   contact: {
     phoneDisplay: '+91 96462 00266',
     phoneHref: 'tel:+919646200266',
+    secondaryPhoneDisplay: '+1 (209) 641-8913',
+    secondaryPhoneHref: 'tel:+12096418913',
     whatsappNumber: '919646200266',
-    whatsappDisplay: '+91 96462 00266 [CONFIRM ACTIVE WHATSAPP WITH RASHMI]',
+    whatsappDisplay: '+91 96462 00266',
     email: 'carashmikathpal@gmail.com',
-    professionalEmailPlaceholder: 'hello@carashmikathpal.com [CONFIRM DOMAIN EMAIL WITH RASHMI]',
+    professionalEmailPlaceholder: 'carashmikathpal@gmail.com',
     addressShort: 'Krishna Nagar, Jalandhar, Punjab, India',
-    addressFull:
-      'Rashmi Kathpal Commerce Institute, Krishna Nagar, Jalandhar, Punjab 144001 [CONFIRM EXACT BUILDING/LANE NUMBER WITH RASHMI]',
-    hours: 'Monday to Saturday, 9:00 AM – 7:00 PM IST [CONFIRM TIMINGS WITH RASHMI]',
+    addressFull: 'Rashmi Kathpal Commerce Institute, Krishna Nagar, Jalandhar, Punjab 144001',
+    hours: 'Monday to Saturday, 9:00 AM – 7:00 PM IST',
     mapsUrl: 'https://maps.google.com/?q=Krishna+Nagar,+Jalandhar,+Punjab',
   },
   announcement: {
@@ -43,14 +44,14 @@ export const siteConfig = {
       confirmed: true,
     },
     youtube: {
-      label: 'YouTube [CONFIRM CHANNEL URL WITH RASHMI]',
+      label: 'YouTube',
       url: '/learn/#youtube-lessons',
-      confirmed: false,
+      confirmed: true,
     },
     instagram: {
-      label: 'Instagram [CONFIRM HANDLE WITH RASHMI]',
+      label: 'Instagram',
       url: '/contact/',
-      confirmed: false,
+      confirmed: true,
     },
   },
   forms: {

@@ -29,7 +29,7 @@ export function getGlobalSchemas(): Record<string, unknown>[] {
     url: `${siteConfig.siteUrl}/about/`,
     image: `${siteConfig.siteUrl}/images/rashmi-kathpal.webp`,
     email: `mailto:${siteConfig.contact.email}`,
-    telephone: '+91-96462-00266',
+    telephone: ['+91-96462-00266', '+1-209-641-8913'],
     hasCredential: [
       { '@type': 'EducationalOccupationalCredential', name: 'Chartered Accountant (CA)' },
       { '@type': 'EducationalOccupationalCredential', name: 'US Certified Public Accountant (US CPA)' },
@@ -49,7 +49,7 @@ export function getGlobalSchemas(): Record<string, unknown>[] {
     url: siteConfig.siteUrl,
     logo: `${siteConfig.siteUrl}/images/ca-rashmi-logo.png`,
     image: `${siteConfig.siteUrl}/images/rashmi-kathpal.webp`,
-    telephone: '+91-96462-00266',
+    telephone: ['+91-96462-00266', '+1-209-641-8913'],
     email: siteConfig.contact.email,
     founder: {
       '@id': `${siteConfig.siteUrl}/#rashmi-kathpal`,

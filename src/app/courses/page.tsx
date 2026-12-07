@@ -37,7 +37,7 @@ export default function CoursesPage() {
           <div className="section-header">
             <h2>Current ICAI Scheme Structure at a Glance</h2>
             <p className="section-lead">
-              <span className="confirm-tag">[VERIFY ON ICAI SITE]</span> Summary of the current ICAI New Scheme of Education and Training across Foundation, Intermediate, and Final.
+              Summary of the current ICAI New Scheme of Education and Training across Foundation, Intermediate, and Final.
             </p>
           </div>
 

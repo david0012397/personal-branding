@@ -122,7 +122,6 @@ export function CoursePageTemplate({ course }: { course: CourseItem }) {
             <h2>{course.syllabusTitle}</h2>
             {course.syllabusVerificationNote && (
               <p className="section-lead">
-                <span className="confirm-tag">{course.syllabusVerificationNote}</span>{' '}
                 Always verify the latest exam notifications and paper updates directly on the official governing body website before registering.
               </p>
             )}

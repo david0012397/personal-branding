@@ -52,13 +52,23 @@ export function SiteFooter() {
               </div>
               <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
                 <Phone size={16} aria-hidden="true" style={{ flexShrink: 0, color: 'var(--color-on-navy-gold)' }} />
-                <a
-                  href={siteConfig.contact.phoneHref}
-                  style={{ color: 'var(--color-on-navy)' }}
-                  onClick={() => trackEvent('call_click', { location: 'footer' })}
-                >
-                  {siteConfig.contact.phoneDisplay}
-                </a>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem 0.75rem', alignItems: 'center' }}>
+                  <a
+                    href={siteConfig.contact.phoneHref}
+                    style={{ color: 'var(--color-on-navy)' }}
+                    onClick={() => trackEvent('call_click', { location: 'footer' })}
+                  >
+                    {siteConfig.contact.phoneDisplay}
+                  </a>
+                  <span aria-hidden="true" style={{ opacity: 0.5 }}>·</span>
+                  <a
+                    href={siteConfig.contact.secondaryPhoneHref}
+                    style={{ color: 'var(--color-on-navy)' }}
+                    onClick={() => trackEvent('call_click', { location: 'footer_secondary' })}
+                  >
+                    {siteConfig.contact.secondaryPhoneDisplay}
+                  </a>
+                </div>
               </div>
               <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
                 <Mail size={16} aria-hidden="true" style={{ flexShrink: 0, color: 'var(--color-on-navy-gold)' }} />
@@ -123,12 +133,12 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link href={siteConfig.social.youtube.url}>
-                  YouTube {siteConfig.social.youtube.confirmed ? '' : '[CONFIRM CHANNEL]'}
+                  YouTube
                 </Link>
               </li>
               <li>
                 <Link href={siteConfig.social.instagram.url}>
-                  Instagram {siteConfig.social.instagram.confirmed ? '' : '[CONFIRM HANDLE]'}
+                  Instagram
                 </Link>
               </li>
               <li style={{ marginTop: '0.5rem', paddingTop: '0.5rem', borderTop: '1px solid var(--color-on-navy-border)' }}>

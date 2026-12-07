@@ -14,7 +14,7 @@ export default function RefundPolicyPage() {
       <div className="container-narrow" style={{ display: 'grid', gap: '1.5rem' }}>
         <h1>Refund &amp; Batch Transfer Policy</h1>
         <p style={{ color: 'var(--color-ink-muted)' }}>
-          <span className="confirm-tag">[CONFIRM EXACT REFUND WINDOW &amp; TERMS WITH RASHMI BEFORE PUBLISH]</span>
+          Clear written policy provided at the time of batch enrolment.
         </p>
 
         <h2>1. Evaluate First via Free Demo</h2>
@@ -22,7 +22,7 @@ export default function RefundPolicyPage() {
           Every prospective student is encouraged to attend a free demo class (offline in Krishna Nagar, Jalandhar or live online) before paying batch tuition fees so teaching pace and fit are clear upfront.
         </p>
 
-        <h2>2. Fee Refund &amp; Adjustment Guidelines [CONFIRM WITH RASHMI]</h2>
+        <h2>2. Fee Refund &amp; Adjustment Guidelines</h2>
         <p>
           Insert your exact written tuition refund window here (for example: whether fees are refundable within X days of batch start after deducting study-material costs, or adjustable toward a subsequent attempt/batch). Do not publish unapproved fee promises.
         </p>

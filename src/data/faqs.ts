@@ -41,14 +41,14 @@ export const generalFaqs: FAQItem[] = [
     category: 'CA & Commerce',
     question: 'Where are offline classes held, and can outstation students join online?',
     answer:
-      'Offline classes are conducted at Rashmi Kathpal Commerce Institute in Krishna Nagar, Jalandhar, Punjab. Students across Punjab, nearby states, and other cities can join via live interactive online batches [CONFIRM HYBRID SCHEDULE WITH RASHMI].',
+      'Offline classes are conducted at Rashmi Kathpal Commerce Institute in Krishna Nagar, Jalandhar, Punjab. Students across Punjab, nearby states, and other cities can join via live interactive online batches.',
   },
   {
     id: 'faq-icai-scheme',
     category: 'CA & Commerce',
     question: 'Are your CA Foundation and CA Intermediate notes updated for the ICAI New Scheme?',
     answer:
-      'Yes. Teaching covers the current ICAI New Scheme—Foundation (4 papers including Quantitative Aptitude) and Intermediate (6 papers across 2 groups) [VERIFY LATEST NOTIFICATIONS ON ICAI SITE].',
+      'Yes. Teaching covers the current ICAI New Scheme—Foundation (4 papers including Quantitative Aptitude) and Intermediate (6 papers across 2 groups).',
   },
   {
     id: 'faq-global-platform',
