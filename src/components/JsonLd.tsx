@@ -47,7 +47,7 @@ export function getGlobalSchemas(): Record<string, unknown>[] {
     '@id': `${siteConfig.siteUrl}/#institute`,
     name: siteConfig.instituteName,
     url: siteConfig.siteUrl,
-    logo: `${siteConfig.siteUrl}/images/ca-rashmi-logo.svg`,
+    logo: `${siteConfig.siteUrl}/images/ca-rashmi-logo.png`,
     image: `${siteConfig.siteUrl}/images/rashmi-kathpal.webp`,
     telephone: '+91-96462-00266',
     email: siteConfig.contact.email,

@@ -85,8 +85,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <link
           rel="icon"
-          href={assetPath('/images/ca-rashmi-logo.svg')}
-          type="image/svg+xml"
+          href={assetPath('/images/ca-rashmi-logo.png')}
+          type="image/png"
         />
         {globalSchemas.map((schema, idx) => (
           <JsonLd key={idx} data={schema} />

@@ -92,12 +92,12 @@ export function BrandHeader() {
         <div className="container header-inner">
           <Link href="/" className="brand-link" aria-label="CA Rashmi Kathpal home">
             <img
-              src={assetPath('/images/ca-rashmi-logo.svg')}
+              src={assetPath('/images/ca-rashmi-logo.webp')}
               alt=""
-              width={46}
-              height={40}
+              width={68}
+              height={29}
               aria-hidden="true"
-              style={{ flexShrink: 0 }}
+              style={{ flexShrink: 0, objectFit: 'contain' }}
             />
             <span className="brand-wordmark">
               <span className="brand-name">{siteConfig.brandName}</span>

@@ -23,11 +23,12 @@ export function SiteFooter() {
                 }}
               >
                 <img
-                  src={assetPath('/images/ca-rashmi-logo.svg')}
+                  src={assetPath('/images/ca-rashmi-logo.webp')}
                   alt="CA Rashmi Kathpal emblem"
-                  width={42}
-                  height={36}
+                  width={64}
+                  height={28}
                   loading="lazy"
+                  style={{ objectFit: 'contain' }}
                 />
               </div>
               <div>
