@@ -2,6 +2,7 @@ import React from 'react';
 import { Award } from 'lucide-react';
 import { recognitionMoments } from '@/data/achievements';
 import { assetPath } from '@/data/siteConfig';
+import { MarqueeLoop } from '@/components/MarqueeLoop';
 
 export function MomentsOfRecognitionSection({ surface = 'paper' }: { surface?: 'paper' | 'surface' | 'tint' }) {
   const sectionClass =
@@ -21,26 +22,28 @@ export function MomentsOfRecognitionSection({ surface = 'paper' }: { surface?: '
           </span>
           <h2>Honours, ICAI conclaves &amp; speaking engagements</h2>
           <p className="section-lead">
-            Highlights from ICAI branch felicitations, regional conclaves, academic forums, and keynote speaking appearances across Rashmi’s practice and mentorship journey.
+            Highlights from ICAI branch felicitations, Yugantar mega conferences, judging panels, academic forums, and keynote speaking appearances across Rashmi’s practice and mentorship journey.
           </p>
         </div>
 
-        <div className="grid-3">
+        <MarqueeLoop label="Moments of Recognition Loop" durationSeconds={64}>
           {recognitionMoments.map((item) => (
             <article key={item.id} className="card recognition-card">
-              <div className="recognition-photo-frame">
-                <img
-                  src={assetPath(item.imagePath)}
-                  alt={item.imageAlt}
-                  width={640}
-                  height={480}
-                  loading="lazy"
-                  className="recognition-photo-img"
-                />
+              <div className="recognition-photo-ring">
+                <div className="recognition-photo-frame">
+                  <img
+                    src={assetPath(item.imagePath)}
+                    alt={item.imageAlt}
+                    width={360}
+                    height={360}
+                    loading="eager"
+                    className="recognition-photo-img"
+                  />
+                </div>
               </div>
               <div className="recognition-card-body">
                 <span className="badge badge-gold">{item.category}</span>
-                <h3 style={{ fontSize: '1.1875rem', lineHeight: 1.3 }}>{item.title}</h3>
+                <h3 style={{ fontSize: '1.125rem', lineHeight: 1.3 }}>{item.title}</h3>
                 <p style={{ fontSize: '0.8125rem', fontWeight: 600, color: 'var(--color-brand-blue)', margin: 0 }}>
                   {item.subtitle}
                 </p>
@@ -50,7 +53,7 @@ export function MomentsOfRecognitionSection({ surface = 'paper' }: { surface?: '
               </div>
             </article>
           ))}
-        </div>
+        </MarqueeLoop>
       </div>
     </section>
   );

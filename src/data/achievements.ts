@@ -61,4 +61,54 @@ export const recognitionMoments: RecognitionItem[] = [
     imagePath: '/images/achievements/recognition-6.webp',
     imageAlt: 'CA Rashmi Kathpal receiving an appreciation plaque at the Maharana Pratap Commerce Forum Award Ceremony',
   },
+  {
+    id: 'icai-yugantar-award-presentation',
+    title: 'Yugantar CA Students Mega Conference Presentation',
+    category: 'ICAI Mega Conference',
+    subtitle: 'ICAI & NICASA Jalandhar · Yugantar Conference',
+    description:
+      'Presenting a conference memento on stage alongside ICAI office bearers and student leaders at the Yugantar CA Students Mega Conference.',
+    imagePath: '/images/achievements/recognition-7.webp',
+    imageAlt: 'CA Rashmi Kathpal presenting an award at the Yugantar CA Students Mega Conference',
+  },
+  {
+    id: 'academic-dais-felicitation',
+    title: 'Academic Seminar Dais Felicitation',
+    category: 'Guest Honour',
+    subtitle: 'Faculty & Institutional Welcome',
+    description:
+      'Felicitated with a ceremonial sapling and souvenir publication by senior faculty members during an academic guest session.',
+    imagePath: '/images/achievements/recognition-8.webp',
+    imageAlt: 'CA Rashmi Kathpal being felicitated with a plant and book at an academic seminar',
+  },
+  {
+    id: 'icai-jalandhar-group-felicitation',
+    title: 'ICAI Jalandhar Branch Felicitation Group Photo',
+    category: 'Branch Leadership',
+    subtitle: 'Jalandhar Branch of NIRC of ICAI',
+    description:
+      'Group felicitation alongside Jalandhar Branch Chairperson CA Ritu Sharma and fellow Chartered Accountants.',
+    imagePath: '/images/achievements/recognition-9.webp',
+    imageAlt: 'CA Rashmi Kathpal in a group felicitation photo with ICAI Jalandhar Branch members',
+  },
+  {
+    id: 'icai-jalandhar-debate-judge',
+    title: 'Official Judge at ICAI Jalandhar Debate & Poetry Competition',
+    category: 'Competition Judge',
+    subtitle: 'Jalandhar Branch of NIRC of ICAI · Debate & Poetry Competition',
+    description:
+      'Serving on the official judging panel for the ICAI Jalandhar Branch Debate and Poetry Competition alongside CA Tanvi Passi and Branch Chairperson CA Ritu Sharma.',
+    imagePath: '/images/achievements/recognition-10.webp',
+    imageAlt: 'CA Rashmi Kathpal seated as Judge at the ICAI Jalandhar Branch Debate and Poetry Competition',
+  },
+  {
+    id: 'icai-yugantar-honour-plaque',
+    title: 'Yugantar Conference Honour Plaque',
+    category: 'ICAI Felicitation',
+    subtitle: 'Board of Studies (Operations), ICAI · Jalandhar Branch & NICASA',
+    description:
+      'Receiving a commemorative honour plaque on the main stage at the Yugantar CA Students Mega Conference.',
+    imagePath: '/images/achievements/recognition-11.webp',
+    imageAlt: 'CA Rashmi Kathpal receiving an honour plaque at the Yugantar CA Students Mega Conference',
+  },
 ];

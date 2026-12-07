@@ -1434,11 +1434,15 @@ textarea.field-control {
   color: var(--color-ink-muted);
 }
 
-/* Moments of Recognition Gallery */
+/* Moments of Recognition Gallery (Circular Moving Loop) */
 .recognition-card {
-  padding: 0;
-  overflow: hidden;
-  gap: 0;
+  flex: 0 0 clamp(280px, 78vw, 340px);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-4);
   transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
 }
 
@@ -1450,12 +1454,23 @@ textarea.field-control {
   }
 }
 
+.recognition-photo-ring {
+  width: 180px;
+  height: 180px;
+  padding: 4px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-gold) 0%, var(--color-brand-blue) 100%);
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+}
+
 .recognition-photo-frame {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 100%;
+  border-radius: 50%;
+  border: 3px solid var(--color-paper);
   background-color: var(--color-surface-tint);
-  border-bottom: 1px solid var(--color-border);
   overflow: hidden;
 }
 
@@ -1467,10 +1482,10 @@ textarea.field-control {
 }
 
 .recognition-card-body {
-  padding: var(--space-5);
+  width: 100%;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 0.55rem;
+  align-items: center;
+  gap: 0.5rem;
   flex: 1;
 }
