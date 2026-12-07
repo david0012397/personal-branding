@@ -73,9 +73,6 @@ export default function ContactPage() {
                       <dt style={{ fontWeight: 700, color: 'var(--color-navy)' }}>Email</dt>
                       <dd style={{ margin: 0 }}>
                         <a href={`mailto:${siteConfig.contact.email}`}>{siteConfig.contact.email}</a>
-                        <div style={{ fontSize: '0.8125rem', color: 'var(--color-ink-muted)', marginTop: '0.25rem' }}>
-                          Recommended domain email: {siteConfig.contact.professionalEmailPlaceholder}
-                        </div>
                       </dd>
                     </div>
                   </div>

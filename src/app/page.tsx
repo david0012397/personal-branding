@@ -445,8 +445,7 @@ export default function HomePage() {
                   <div>
                     <dt className="visually-hidden">Email</dt>
                     <dd style={{ margin: 0 }}>
-                      <a href={`mailto:${siteConfig.contact.email}`}>{siteConfig.contact.email}</a>{' '}
-                      <span className="confirm-tag">[CONFIRM DOMAIN EMAIL]</span>
+                      <a href={`mailto:${siteConfig.contact.email}`}>{siteConfig.contact.email}</a>
                     </dd>
                   </div>
                 </div>

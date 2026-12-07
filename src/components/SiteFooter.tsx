@@ -156,6 +156,17 @@ export function SiteFooter() {
             {siteConfig.compliance.resultsDisclaimer} Student outcomes are published only with written student consent showing exam, year, and attempt.
           </p>
           <p>© {new Date().getFullYear()} {siteConfig.brandName} · {siteConfig.instituteName}, Krishna Nagar, Jalandhar.</p>
+          <p style={{ fontSize: '0.75rem', opacity: 0.85, margin: 0 }}>
+            Website Developed by{' '}
+            <a
+              href="https://lumm.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: 'var(--color-on-navy-gold)', fontWeight: 600, textDecoration: 'underline' }}
+            >
+              LUMM
+            </a>
+          </p>
         </div>
       </div>
     </footer>
