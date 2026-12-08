@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -105,7 +105,7 @@ export function CoursePageTemplate({ course }: { course: CourseItem }) {
               <h3>Batch Status</h3>
               <p style={{ fontWeight: 600, color: 'var(--color-navy)' }}>{course.batchStatus}</p>
               <p style={{ fontSize: '0.9375rem', color: 'var(--color-ink-muted)' }}>
-                Need clarity on timings, offline seats in Krishna Nagar, Jalandhar, or live online access? Send an enquiry below or message directly on WhatsApp.
+                Need clarity on timings, offline seats in Model Town, Jalandhar, or live online access? Send an enquiry below or message directly on WhatsApp.
               </p>
               <p style={{ fontSize: '0.8125rem', color: 'var(--color-ink-subtle)' }}>
                 {siteConfig.compliance.resultsDisclaimer}

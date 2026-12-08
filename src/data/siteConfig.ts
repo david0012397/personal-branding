@@ -21,10 +21,10 @@ export const siteConfig = {
     whatsappDisplay: '+91 96462 00266',
     email: 'carashmikathpal@gmail.com',
     professionalEmailPlaceholder: 'carashmikathpal@gmail.com',
-    addressShort: 'Krishna Nagar, Jalandhar, Punjab, India',
-    addressFull: 'Rashmi Kathpal Commerce Institute, Krishna Nagar, Jalandhar, Punjab 144001',
+    addressShort: 'Model Town, Jalandhar, Punjab, India',
+    addressFull: 'Rashmi Kathpal Commerce Institute, Model Town, Jalandhar, Punjab 144003',
     hours: 'Monday to Saturday, 9:00 AM – 7:00 PM IST',
-    mapsUrl: 'https://maps.google.com/?q=Krishna+Nagar,+Jalandhar,+Punjab',
+    mapsUrl: 'https://maps.google.com/?q=Model+Town,+Jalandhar,+Punjab',
   },
   announcement: {
     dateLabel: 'Practice & Advisory',

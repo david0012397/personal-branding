@@ -7,7 +7,7 @@ export const courses: CourseItem[] = [
     shortTitle: 'CA Foundation',
     category: 'CA',
     audience: 'Class 12 appearing/passed students and commerce beginners targeting ICAI Foundation.',
-    mode: 'Offline (Krishna Nagar, Jalandhar) & Live Online',
+    mode: 'Offline (Model Town, Jalandhar) & Live Online',
     batchStatus: 'Upcoming batch enrolling',
     batchDates: 'Next batch start date: Available on enquiry',
     fees: 'Full course & paper-wise fee structure: Available on enquiry',
@@ -71,7 +71,7 @@ export const courses: CourseItem[] = [
     ],
     seoTitle: 'CA Foundation Classes in Jalandhar & Online | CA Rashmi Kathpal',
     seoDescription:
-      'CA Foundation coaching in Krishna Nagar, Jalandhar and live online by CA Rashmi Kathpal (CA, US CPA, CPA Australia). Concept clarity, weekly tests & structured notes under the 4-paper ICAI scheme.',
+      'CA Foundation coaching in Model Town, Jalandhar and live online by CA Rashmi Kathpal (CA, US CPA, CPA Australia). Concept clarity, weekly tests & structured notes under the 4-paper ICAI scheme.',
   },
   {
     slug: 'ca-intermediate',
@@ -245,7 +245,7 @@ export const courses: CourseItem[] = [
     shortTitle: 'Class 11 CBSE',
     category: 'CBSE Class 11–12',
     audience: 'Class 11 students starting Commerce who want strong basics for Class 12 Boards and CA.',
-    mode: 'Offline (Krishna Nagar, Jalandhar) & Live Online',
+    mode: 'Offline (Model Town, Jalandhar) & Live Online',
     batchStatus: 'Academic session 2026–27 batches',
     batchDates: 'April / Summer / Regular batch timings: Available on enquiry',
     fees: 'Subject-wise & combo package fees: Available on enquiry',
@@ -297,7 +297,7 @@ export const courses: CourseItem[] = [
     ],
     seoTitle: 'Class 11 Commerce & Accountancy Coaching in Jalandhar | CA Rashmi Kathpal',
     seoDescription:
-      'CBSE Class 11 Accountancy (055), Economics (030), and Business Studies (054) coaching in Krishna Nagar, Jalandhar by CA Rashmi Kathpal. Strong foundation for Boards and CA.',
+      'CBSE Class 11 Accountancy (055), Economics (030), and Business Studies (054) coaching in Model Town, Jalandhar by CA Rashmi Kathpal. Strong foundation for Boards and CA.',
   },
   {
     slug: 'class-12-commerce',
@@ -305,7 +305,7 @@ export const courses: CourseItem[] = [
     shortTitle: 'Class 12 CBSE',
     category: 'CBSE Class 11–12',
     audience: 'CBSE Class 12 Commerce students aiming for high board scores and CUET / CA Foundation readiness.',
-    mode: 'Offline (Krishna Nagar, Jalandhar) & Live Online',
+    mode: 'Offline (Model Town, Jalandhar) & Live Online',
     batchStatus: '2026–27 Board & Pre-Board batches',
     batchDates: 'Morning & evening slots: Available on enquiry',
     fees: 'Subject-wise & full commerce package fees: Available on enquiry',

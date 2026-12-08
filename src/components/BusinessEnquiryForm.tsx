@@ -14,6 +14,7 @@ interface BusinessEnquiryFormProps {
 }
 
 const SERVICE_OPTIONS = [
+  'Climate & Sustainability',
   'US CPA / US GAAP Bookkeeping & Reporting',
   'Canadian Accounting & Firm Support',
   'CPA Australia / IFRS Reporting',

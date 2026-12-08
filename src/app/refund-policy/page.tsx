@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { siteConfig } from '@/data/siteConfig';
 
 export const metadata: Metadata = {
@@ -19,7 +19,7 @@ export default function RefundPolicyPage() {
 
         <h2>1. Evaluate First via Free Demo</h2>
         <p>
-          Every prospective student is encouraged to attend a free demo class (offline in Krishna Nagar, Jalandhar or live online) before paying batch tuition fees so teaching pace and fit are clear upfront.
+          Every prospective student is encouraged to attend a free demo class (offline in Model Town, Jalandhar or live online) before paying batch tuition fees so teaching pace and fit are clear upfront.
         </p>
 
         <h2>2. Fee Refund &amp; Adjustment Guidelines</h2>

@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -87,7 +87,7 @@ export function SiteFooter() {
                   rel="noopener noreferrer"
                   style={{ color: 'var(--color-on-navy-gold)', display: 'inline-flex', alignItems: 'center', gap: '0.35rem', fontWeight: 600 }}
                 >
-                  <span>Open Krishna Nagar, Jalandhar on Google Maps</span>
+                  <span>Open Model Town, Jalandhar on Google Maps</span>
                   <ExternalLink size={14} aria-hidden="true" />
                 </a>
               </div>
@@ -166,7 +166,7 @@ export function SiteFooter() {
           <p>
             {siteConfig.compliance.resultsDisclaimer} Student outcomes are published only with written student consent showing exam, year, and attempt.
           </p>
-          <p>© {new Date().getFullYear()} {siteConfig.brandName} · {siteConfig.instituteName}, Krishna Nagar, Jalandhar.</p>
+          <p>© {new Date().getFullYear()} {siteConfig.brandName} · {siteConfig.instituteName}, Model Town, Jalandhar.</p>
           <p style={{ fontSize: '0.75rem', opacity: 0.85, margin: 0 }}>
             Website Developed by{' '}
             <a

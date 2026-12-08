@@ -1,4 +1,4 @@
-import type { FAQItem } from '@/types/content';
+﻿import type { FAQItem } from '@/types/content';
 
 export const generalFaqs: FAQItem[] = [
   {
@@ -41,7 +41,7 @@ export const generalFaqs: FAQItem[] = [
     category: 'CA & Commerce',
     question: 'Where are offline classes held, and can outstation students join online?',
     answer:
-      'Offline classes are conducted at Rashmi Kathpal Commerce Institute in Krishna Nagar, Jalandhar, Punjab. Students across Punjab, nearby states, and other cities can join via live interactive online batches.',
+      'Offline classes are conducted at Rashmi Kathpal Commerce Institute in Model Town, Jalandhar, Punjab. Students across Punjab, nearby states, and other cities can join via live interactive online batches.',
   },
   {
     id: 'faq-icai-scheme',

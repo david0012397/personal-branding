@@ -1,4 +1,4 @@
-import type { ArticleItem, ResultSlot, TestimonialSlot } from '@/types/content';
+﻿import type { ArticleItem, ResultSlot, TestimonialSlot } from '@/types/content';
 import { assetPath } from './siteConfig';
 
 export const trustMetrics = [
@@ -28,7 +28,7 @@ export const credentialsTimeline = [
   {
     title: 'Founded Rashmi Kathpal Commerce Institute (2013)',
     detail:
-      'Started practice and teaching in Krishna Nagar, Jalandhar in 2013 with a single goal: replace rote rules with genuine conceptual clarity.',
+      'Started practice and teaching in Model Town, Jalandhar in 2013 with a single goal: replace rote rules with genuine conceptual clarity.',
   },
   {
     title: 'US Certified Public Accountant (US CPA)',
@@ -262,7 +262,7 @@ export const articles: ArticleItem[] = [
       {
         heading: 'Three high-yield habits for the 80-mark theory paper',
         paragraphs: [
-          'Whether you study offline in Krishna Nagar or online with us, build these three habits three months before February boards:',
+          'Whether you study offline in Model Town or online with us, build these three habits three months before February boards:',
         ],
         bullets: [
           'Always prepare the Asset Account and Accumulated Depreciation Account side-by-side before touching Operating vs Investing Cash Flows.',

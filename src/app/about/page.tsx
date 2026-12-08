@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Award, BookOpen, CheckCircle2, MapPin, ShieldCheck } from 'lucide-react';
 import { credentialsTimeline, teachingMethodPillars } from '@/data/socialProof';
@@ -8,7 +8,7 @@ import { TeamSection } from '@/components/TeamSection';
 export const metadata: Metadata = {
   title: 'About CA Rashmi Kathpal — CA, US CPA & CPA Australia Educator in Jalandhar',
   description:
-    'Meet CA Rashmi Kathpal ("Accounts Expert"), founder of Rashmi Kathpal Commerce Institute in Krishna Nagar, Jalandhar. Triple-qualified in CA, US CPA & CPA Australia.',
+    'Meet CA Rashmi Kathpal ("Accounts Expert"), founder of Rashmi Kathpal Commerce Institute in Model Town, Jalandhar. Triple-qualified in CA, US CPA & CPA Australia.',
   alternates: { canonical: '/about/' },
   openGraph: {
     title: 'About CA Rashmi Kathpal — CA, US CPA & CPA Australia',
@@ -28,7 +28,7 @@ export default function AboutPage() {
               <span className="section-kicker">About Me</span>
               <h1>I believe accounting clicks the moment you see the logic behind the rule</h1>
               <p className="section-lead">
-                I am CA Rashmi Kathpal—Chartered Accountant, US CPA, CPA Australia, practitioner, and founder of Rashmi Kathpal Commerce Institute in Krishna Nagar, Jalandhar.
+                I am CA Rashmi Kathpal—Chartered Accountant, US CPA, CPA Australia, practitioner, and founder of Rashmi Kathpal Commerce Institute in Model Town, Jalandhar.
               </p>
               <p style={{ color: 'var(--color-ink-muted)' }}>
                 Known as the “Accounts Expert”, I have practised and mentored since 2013 because accounting is not a list of dead rules—it is the language real businesses run on.
@@ -61,7 +61,7 @@ export default function AboutPage() {
                 />
               </picture>
               <div className="hero-portrait-caption">
-                <span>Krishna Nagar, Jalandhar · Practice &amp; Teaching</span>
+                <span>Model Town, Jalandhar · Practice &amp; Teaching</span>
                 <span>CA · US CPA · CPA Australia</span>
               </div>
             </div>
@@ -86,7 +86,7 @@ export default function AboutPage() {
                   <span>Rooted in Jalandhar, teaching globally</span>
                 </h3>
                 <p style={{ fontSize: '0.9375rem', color: 'var(--color-ink-muted)' }}>
-                  My institute sits in Krishna Nagar, Jalandhar, serving commerce families across Punjab offline and live online. Next, I am building a dedicated 1-to-1 global chapter marketplace so US CPA, CPA Australia, CPA Canada, CFA, and US CMA learners everywhere can learn tough chapters directly from specialists.
+                  My institute sits in Model Town, Jalandhar, serving commerce families across Punjab offline and live online. Next, I am building a dedicated 1-to-1 global chapter marketplace so US CPA, CPA Australia, CPA Canada, CFA, and US CMA learners everywhere can learn tough chapters directly from specialists.
                 </p>
               </div>
             </div>

@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React, { useId, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
@@ -243,8 +243,8 @@ export function CourseEnquiryForm({
           <label className="field-label" htmlFor={`${uid}-mode`}>
             Preferred class mode
           </label>
-          <select id={`${uid}-mode`} name="mode" className="field-control" defaultValue="Offline (Krishna Nagar, Jalandhar)">
-            <option value="Offline (Krishna Nagar, Jalandhar)">Offline (Krishna Nagar, Jalandhar)</option>
+          <select id={`${uid}-mode`} name="mode" className="field-control" defaultValue="Offline (Model Town, Jalandhar)">
+            <option value="Offline (Model Town, Jalandhar)">Offline (Model Town, Jalandhar)</option>
             <option value="Live Online">Live Online</option>
             <option value="Not sure yet — suggest best fit">Not sure yet — suggest best fit</option>
           </select>

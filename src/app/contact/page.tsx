@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { Clock, ExternalLink, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { BusinessEnquiryForm } from '@/components/BusinessEnquiryForm';
 import { CourseEnquiryForm } from '@/components/CourseEnquiryForm';
@@ -100,7 +100,7 @@ export default function ContactPage() {
 
               <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
                 <div style={{ padding: '1rem 1.25rem', borderBottom: '1px solid var(--color-border)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem' }}>
-                  <strong>Krishna Nagar, Jalandhar Map</strong>
+                  <strong>Model Town, Jalandhar Map</strong>
                   <a
                     href={siteConfig.contact.mapsUrl}
                     target="_blank"
@@ -112,7 +112,7 @@ export default function ContactPage() {
                   </a>
                 </div>
                 <iframe
-                  title="Map of Krishna Nagar, Jalandhar, Punjab"
+                  title="Map of Model Town, Jalandhar, Punjab"
                   src="https://www.openstreetmap.org/export/embed.html?bbox=75.5650%2C31.3090%2C75.5880%2C31.3260&layer=mapnik"
                   width="600"
                   height="320"
@@ -120,7 +120,7 @@ export default function ContactPage() {
                   style={{ width: '100%', height: '300px', border: 0 }}
                 />
                 <div style={{ padding: '0.75rem 1.25rem', fontSize: '0.8125rem', color: 'var(--color-ink-muted)', backgroundColor: 'var(--color-surface-tint)' }}>
-                  Showing Krishna Nagar, Jalandhar, Punjab.
+                  Showing Model Town, Jalandhar, Punjab.
                 </div>
               </div>
             </div>

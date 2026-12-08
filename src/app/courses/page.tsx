@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { CoursesHubClient } from '@/components/CoursesHubClient';
 import { StudentsSection } from '@/components/StudentsSection';
 import { siteConfig } from '@/data/siteConfig';
@@ -25,7 +25,7 @@ export default function CoursesPage() {
             <span className="section-kicker">Courses Hub</span>
             <h1>Accountancy, CA &amp; Global Finance Courses</h1>
             <p className="section-lead">
-              Offline classes in Krishna Nagar, Jalandhar and interactive online batches. Select any course to inspect its updated ICAI New Scheme or CBSE syllabus, outcomes, and enquiry form.
+              Offline classes in Model Town, Jalandhar and interactive online batches. Select any course to inspect its updated ICAI New Scheme or CBSE syllabus, outcomes, and enquiry form.
             </p>
           </div>
           <CoursesHubClient />

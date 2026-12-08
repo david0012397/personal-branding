@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import { X } from 'lucide-react';
@@ -95,7 +95,7 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
             <p className="field-hint" style={{ marginTop: '0.25rem' }}>
               {mode === 'business'
                 ? 'For domestic & international firms seeking CA, US CPA, CPA Australia, or bookkeeping support.'
-                : 'Try a live session in Krishna Nagar, Jalandhar or online before you decide.'}
+                : 'Try a live session in Model Town, Jalandhar or online before you decide.'}
             </p>
           </div>
           <button

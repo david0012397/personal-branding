@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
   ArrowRight,
@@ -360,7 +360,7 @@ export default function HomePage() {
               </span>
               <h2>Part-time CA &amp; Commerce mentorship in Jalandhar</h2>
               <p className="section-lead">
-                Alongside her advisory practice, Rashmi mentors select part-time CA Foundation, CA Intermediate, and Class 11–12 Commerce batches in Krishna Nagar, Jalandhar and online.
+                Alongside her advisory practice, Rashmi mentors select part-time CA Foundation, CA Intermediate, and Class 11–12 Commerce batches in Model Town, Jalandhar and online.
               </p>
             </div>
 
@@ -416,7 +416,7 @@ export default function HomePage() {
             <div style={{ display: 'grid', gap: '1.25rem' }}>
               <h2>Partner with CA Rashmi Kathpal &amp; her team</h2>
               <p className="section-lead">
-                Reach out for US CPA, Canadian, IFRS, or Indian CA engagements—or connect with our office in Krishna Nagar, Jalandhar.
+                Reach out for US CPA, Canadian, IFRS, or Indian CA engagements—or connect with our office in Model Town, Jalandhar.
               </p>
               <FinalCtaButtons />
             </div>

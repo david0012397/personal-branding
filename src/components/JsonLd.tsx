@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { siteConfig } from '@/data/siteConfig';
 import type { CourseItem, FAQItem } from '@/types/content';
 
@@ -56,7 +56,7 @@ export function getGlobalSchemas(): Record<string, unknown>[] {
     },
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Krishna Nagar',
+      streetAddress: 'Model Town',
       addressLocality: 'Jalandhar',
       addressRegion: 'Punjab',
       postalCode: '144001',
