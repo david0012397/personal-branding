@@ -11,6 +11,7 @@ import { trackEvent } from '@/lib/analytics';
 const NAV_ITEMS = [
   { href: '/', label: 'Home' },
   { href: '/about/', label: 'About & Credentials' },
+  { href: '/#expertise', label: 'Expertise' },
   { href: '/#team', label: 'Team' },
   { href: '/courses/', label: 'Academy' },
   { href: '/platform/', label: '1-to-1 Platform' },

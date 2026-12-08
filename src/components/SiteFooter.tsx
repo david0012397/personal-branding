@@ -110,6 +110,7 @@ export function SiteFooter() {
             <h2 className="footer-heading">Explore</h2>
             <ul className="footer-links">
               <li><Link href="/about/">About CA Rashmi Kathpal</Link></li>
+              <li><Link href="/#expertise">Our Expertise</Link></li>
               <li><Link href="/results/">Verified Results &amp; Reviews</Link></li>
               <li><Link href="/learn/">Free Guides, Blog &amp; Videos</Link></li>
               <li><Link href="/platform/">1-to-1 Chapter Platform Waitlist</Link></li>

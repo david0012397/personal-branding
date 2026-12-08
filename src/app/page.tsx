@@ -22,6 +22,7 @@ import { courses } from '@/data/courses';
 import { generalFaqs } from '@/data/faqs';
 import { assetPath, siteConfig } from '@/data/siteConfig';
 import { credentialsTimeline } from '@/data/socialProof';
+import { AreasOfExpertiseSection } from '@/components/AreasOfExpertiseSection';
 import { BusinessEnquiryForm } from '@/components/BusinessEnquiryForm';
 import { BlogsSection } from '@/components/BlogsSection';
 import { FaqAccordion } from '@/components/FaqAccordion';
@@ -197,6 +198,10 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Areas of Expertise Section — Starts */}
+      <AreasOfExpertiseSection surface="tint" />
+      {/* Areas of Expertise Section — Ends */}
 
       {/* 4. Rashmi's Achievements & Credentials */}
       <section className="section section-surface" id="meet-rashmi">
