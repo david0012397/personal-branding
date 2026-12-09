@@ -27,20 +27,30 @@ import { BusinessEnquiryForm } from '@/components/BusinessEnquiryForm';
 import { BlogsSection } from '@/components/BlogsSection';
 import { FaqAccordion } from '@/components/FaqAccordion';
 import { FinalCtaButtons, HeroButtons } from '@/components/HomeClientSections';
-import { JsonLd, getFaqSchema } from '@/components/JsonLd';
+import { JsonLd, getFaqSchema, getHomeWebPageSchema } from '@/components/JsonLd';
 import { MomentsOfRecognitionSection } from '@/components/MomentsOfRecognitionSection';
 import { OurEthicsSection } from '@/components/OurEthicsSection';
 import { TeamSection } from '@/components/TeamSection';
 
 export const metadata: Metadata = {
-  title: 'CA Rashmi Kathpal — Chartered Accountant, US CPA & CPA Australia | Portfolio & Advisory',
+  title: 'CA Rashmi Kathpal — Chartered Accountant, US CPA & CPA Australia | Climate Reporting & Advisory',
   description:
-    'Portfolio of CA Rashmi Kathpal (CA, US CPA, CPA Australia) and her accounting team—supporting US, Canadian, Australian & Indian businesses, plus part-time CA/Commerce mentorship.',
+    'Portfolio of CA Rashmi Kathpal (CA, US CPA, CPA Australia) in Model Town, Jalandhar—specializing in Climate Disclosure, Climate Reporting, US/Canadian/Australian accounting, Virtual CFO, and part-time CA mentorship.',
+  keywords: [
+    'CA Rashmi Kathpal',
+    'Climate Disclosure',
+    'Climate Reporting',
+    'Sustainability Reporting',
+    'Assurance Prep',
+    'Virtual CFO',
+    'Chartered Accountant Model Town Jalandhar',
+    'US CPA CPA Australia',
+  ],
   alternates: { canonical: '/' },
   openGraph: {
     title: 'CA Rashmi Kathpal — Chartered Accountant, US CPA & CPA Australia',
     description:
-      'Triple-qualified accounting leader and cross-border team for US GAAP, Canadian, IFRS/AASB, and Indian CA work.',
+      'Specialists in Climate Disclosure and Climate Reporting, backed by strong accounting, Virtual CFO, and cross-border CA/CPA operations.',
     url: '/',
   },
 };
@@ -96,6 +106,7 @@ export default function HomePage() {
 
   return (
     <>
+      <JsonLd data={getHomeWebPageSchema()} />
       <JsonLd data={getFaqSchema(generalFaqs)} />
 
       {/* 1. Hero — Executive Portfolio Identity */}

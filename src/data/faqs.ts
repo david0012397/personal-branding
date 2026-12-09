@@ -2,6 +2,20 @@
 
 export const generalFaqs: FAQItem[] = [
   {
+    id: 'faq-climate-disclosure-reporting',
+    category: 'CA & CPA Advisory',
+    question: 'What do Climate Disclosure and Climate Reporting services include for businesses?',
+    answer:
+      'Climate Disclosure and Climate Reporting cover structuring emissions data, preparing clear disclosures aligned with leading climate reporting frameworks, compiling sustainability reports, and organizing audit-ready assurance schedules so stakeholders and reviewers can verify reported metrics.',
+  },
+  {
+    id: 'faq-virtual-cfo-assurance',
+    category: 'CA & CPA Advisory',
+    question: 'How does Virtual CFO support work alongside Bookkeeping and Assurance Prep?',
+    answer:
+      'Virtual CFO advisory provides strategic financial leadership—cash-flow planning, month-end close governance, and management reporting—without full-time executive cost, while our accounting team manages daily bookkeeping, reconciliations, and assurance-ready documentation.',
+  },
+  {
     id: 'faq-ca-vs-cpa',
     category: 'CA & CPA Advisory',
     question: 'What is the difference between a Chartered Accountant (CA), US CPA, and CPA Australia—and how does dual qualification help my business?',

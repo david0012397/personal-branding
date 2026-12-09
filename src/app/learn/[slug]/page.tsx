@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { ArrowLeft, CalendarCheck } from 'lucide-react';
 import { articles } from '@/data/socialProof';
 import { siteConfig } from '@/data/siteConfig';
-import { JsonLd } from '@/components/JsonLd';
+import { JsonLd, getBreadcrumbSchema } from '@/components/JsonLd';
 
 export function generateStaticParams() {
   return articles.map((post) => ({ slug: post.slug }));
@@ -54,13 +54,25 @@ export default async function ArticlePage({
     publisher: {
       '@type': 'EducationalOrganization',
       name: siteConfig.instituteName,
+      url: siteConfig.siteUrl,
     },
     mainEntityOfPage: `${siteConfig.siteUrl}/learn/${post.slug}/`,
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['h1', 'h2', 'p'],
+    },
   };
+
+  const breadcrumbSchema = getBreadcrumbSchema([
+    { name: 'Home', url: `${siteConfig.siteUrl}/` },
+    { name: 'Learn', url: `${siteConfig.siteUrl}/learn/` },
+    { name: post.title, url: `${siteConfig.siteUrl}/learn/${post.slug}/` },
+  ]);
 
   return (
     <>
       <JsonLd data={articleSchema} />
+      <JsonLd data={breadcrumbSchema} />
       <article className="section section-paper">
         <div className="container-narrow" style={{ display: 'grid', gap: '1.75rem' }}>
           <div>

@@ -43,11 +43,38 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   title: {
-    default: 'CA Rashmi Kathpal — CA Coaching in Jalandhar, Class 11–12 & Global Certifications',
+    default: 'CA Rashmi Kathpal — Chartered Accountant, US CPA & CPA Australia | Climate Reporting & Advisory',
     template: '%s',
   },
   description:
-    'Learn Accounting and Finance from CA Rashmi Kathpal (CA, US CPA, CPA Australia). CA Foundation, CA Intermediate & CBSE Class 11–12 coaching in Jalandhar and online.',
+    'CA Rashmi Kathpal (CA, US CPA, CPA Australia) and her team in Model Town, Jalandhar—specializing in Climate Disclosure, Climate Reporting, US/Canadian/Australian accounting, Virtual CFO, and CA mentorship.',
+  keywords: [
+    'CA Rashmi Kathpal',
+    'Chartered Accountant Jalandhar',
+    'US CPA India',
+    'CPA Australia',
+    'Climate Disclosure',
+    'Climate Reporting',
+    'Sustainability Reporting',
+    'Emissions Data',
+    'Assurance Prep',
+    'Virtual CFO',
+    'Client Accounting',
+    'Finance Operations',
+    'Canadian Accounting Support',
+    'CA Coaching Model Town Jalandhar',
+  ],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-snippet': -1,
+      'max-image-preview': 'large',
+      'max-video-preview': -1,
+    },
+  },
   alternates: {
     canonical: '/',
   },
